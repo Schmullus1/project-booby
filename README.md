@@ -4,7 +4,7 @@
 A standalone mod restoring the alternate English radio dialogue and matching subtitles from the PS4 release of Ace Combat 5.
 
 Supports:
-- [sal063's Ace-Combat-5-Static-recompilation](https://github.com/Harold0777/eagle_five_recomp) on Windows
+- [sal063's Ace-Combat-5-Static-recompilation](https://github.com/sal063/Ace-Combat-5-Static-recompilation) on Windows
 - [Harold0777's eagle_five_recomp](https://github.com/Harold0777/eagle_five_recomp) on Linux
 
 
