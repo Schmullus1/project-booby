@@ -1,0 +1,32 @@
+# Copyrighted game assets
+files/
+CUSA13351/
+ac5_disc/
+*.pkg
+*.iso
+*.PAC
+*.pac
+*.TBL
+*.tbl
+
+# Generated and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.bak
+
+# Build outputs
+build/
+build-*/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Local development files
+.env
+.vscode/
+.idea/

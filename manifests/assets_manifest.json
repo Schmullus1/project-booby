@@ -1,0 +1,2652 @@
+{
+  "name": "Alternate English Dub Restoration",
+  "version": "0.4.0",
+  "files": [
+    {
+      "source": "stream/RADIOEE.TBL",
+      "destination": "BIN/RADIOEE.TBL",
+      "size": 47720,
+      "sha256": "0c9b141f79efa020c88dfcd4c515b4b2d306f284c99f58f141833a0fcdeb2d3e"
+    },
+    {
+      "source": "stream/RADIOJE.TBL",
+      "destination": "BIN/RADIOJE.TBL",
+      "size": 47720,
+      "sha256": "521c17df5388adacad6d48a6533cea5c71e7458e1accb431f9f2b3a5a444c959"
+    },
+    {
+      "source": "stream/RADIOJE.PAC",
+      "destination": "BIN/RADIOJE.PAC",
+      "size": 522629120,
+      "sha256": "38e4aa994127d778e659f200d750dc6b78d9edc45bb57ec48feb1e1925096514"
+    },
+    {
+      "source": "makepack/radio/b09b/b09bRjpneng.pac",
+      "destination": "radio/b09b/b09bRjpneng.pac",
+      "size": 76972,
+      "sha256": "0a7ee881ccbe62d417a5ee2d5fdfdef37745c4d3c34519eef1c223412db1473c"
+    },
+    {
+      "source": "makepack/radio/b09b/b09bRjpneng.tbl",
+      "destination": "radio/b09b/b09bRjpneng.tbl",
+      "size": 20,
+      "sha256": "4f55e429d7daadda9c82d63c465e38b635ccbd2cef0275400e00876d07a522e8"
+    },
+    {
+      "source": "makepack/radio/b09b/b09bRjpnjpn.pac",
+      "destination": "radio/b09b/b09bRjpnjpn.pac",
+      "size": 86572,
+      "sha256": "bf8ed3afb921be19e27e7288a6525bbd89925d2f2e48ba0f2986e50351541f83"
+    },
+    {
+      "source": "makepack/radio/b09b/b09bRjpnjpn.tbl",
+      "destination": "radio/b09b/b09bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "587d7e7bae37f738c3dd00c0a5e86a0d6f53b2e17e45003d6c9329f7bc5652dd"
+    },
+    {
+      "source": "makepack/radio/b09b/livemap.bin",
+      "destination": "radio/b09b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/b09b/ordermap.bin",
+      "destination": "radio/b09b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/b20c/b20cRjpneng.pac",
+      "destination": "radio/b20c/b20cRjpneng.pac",
+      "size": 85516,
+      "sha256": "ef948de25791e57dc78963428a5b812415f9067a5f10f4d4732b5fb8d7a95f27"
+    },
+    {
+      "source": "makepack/radio/b20c/b20cRjpneng.tbl",
+      "destination": "radio/b20c/b20cRjpneng.tbl",
+      "size": 20,
+      "sha256": "6d9d1e55b35f472975765d4782944ad42c0fe9076b0484f88a4c5a407bfb467b"
+    },
+    {
+      "source": "makepack/radio/b20c/b20cRjpnjpn.pac",
+      "destination": "radio/b20c/b20cRjpnjpn.pac",
+      "size": 119932,
+      "sha256": "910cbea5979b41f203467ce87ffabe5b9ac6967f22a660bf8ba630fae5b37ae1"
+    },
+    {
+      "source": "makepack/radio/b20c/b20cRjpnjpn.tbl",
+      "destination": "radio/b20c/b20cRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "aa2c5b4e7c31ea73f09a92ac4453ac664113793875ce28b776161735dee063a0"
+    },
+    {
+      "source": "makepack/radio/b20c/livemap.bin",
+      "destination": "radio/b20c/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/b20c/ordermap.bin",
+      "destination": "radio/b20c/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/b21b/b21bRjpneng.pac",
+      "destination": "radio/b21b/b21bRjpneng.pac",
+      "size": 75772,
+      "sha256": "b74919f14d25c9dd68949d5f41339265b66a6632aadae73abb1e544cf4bd96a8"
+    },
+    {
+      "source": "makepack/radio/b21b/b21bRjpneng.tbl",
+      "destination": "radio/b21b/b21bRjpneng.tbl",
+      "size": 20,
+      "sha256": "81a83fc0a06c0017fb6d1091077684d1a0372590336a0a725426e2495f5957f8"
+    },
+    {
+      "source": "makepack/radio/b21b/b21bRjpnjpn.pac",
+      "destination": "radio/b21b/b21bRjpnjpn.pac",
+      "size": 84908,
+      "sha256": "a4a7fd7036c4976de50e62da71c6e274a40c2964d5c16b882d7c1ecb90c34b6d"
+    },
+    {
+      "source": "makepack/radio/b21b/b21bRjpnjpn.tbl",
+      "destination": "radio/b21b/b21bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "19127ea874b5a92d8c5b801978ba1752234eadb42eee0bdc876fe1d9dfb3f80d"
+    },
+    {
+      "source": "makepack/radio/b21b/livemap.bin",
+      "destination": "radio/b21b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/b21b/ordermap.bin",
+      "destination": "radio/b21b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/b27c/b27cRjpneng.pac",
+      "destination": "radio/b27c/b27cRjpneng.pac",
+      "size": 77468,
+      "sha256": "95c2263812b44a929b36ad61693b4dfd701115aac9a88308f4ef34cf1e10e3c1"
+    },
+    {
+      "source": "makepack/radio/b27c/b27cRjpneng.tbl",
+      "destination": "radio/b27c/b27cRjpneng.tbl",
+      "size": 20,
+      "sha256": "8156f7be625acf9dc182b1c115c2ec985cba9774b4c440284515aadffb0cb4fe"
+    },
+    {
+      "source": "makepack/radio/b27c/b27cRjpnjpn.pac",
+      "destination": "radio/b27c/b27cRjpnjpn.pac",
+      "size": 92892,
+      "sha256": "6739f6a420df9dbd9b9f00e700c6bed9b41840db611951ebcadc5d0ac0ff80f4"
+    },
+    {
+      "source": "makepack/radio/b27c/b27cRjpnjpn.tbl",
+      "destination": "radio/b27c/b27cRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "468331d43bb5b1e84b20c0dce8ed7e5cbe134102da1658ac6b3051a390d6fb0e"
+    },
+    {
+      "source": "makepack/radio/b27c/livemap.bin",
+      "destination": "radio/b27c/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/b27c/ordermap.bin",
+      "destination": "radio/b27c/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/b27d/b27dRjpneng.pac",
+      "destination": "radio/b27d/b27dRjpneng.pac",
+      "size": 78860,
+      "sha256": "8305ea672e901e6a2798a176fe02b540e2a3131ffd6e4168908c9edf59f58f40"
+    },
+    {
+      "source": "makepack/radio/b27d/b27dRjpneng.tbl",
+      "destination": "radio/b27d/b27dRjpneng.tbl",
+      "size": 20,
+      "sha256": "5626ecd06071626b94bd97dcf1a3a25b6b664b1fec873fbae7d22e7a2fba6105"
+    },
+    {
+      "source": "makepack/radio/b27d/b27dRjpnjpn.pac",
+      "destination": "radio/b27d/b27dRjpnjpn.pac",
+      "size": 90732,
+      "sha256": "607c846bd4fac2450f3f8bb814b8d7e144b38c47a64a0ca37c8c4c1a5757ed4d"
+    },
+    {
+      "source": "makepack/radio/b27d/b27dRjpnjpn.tbl",
+      "destination": "radio/b27d/b27dRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "02d79a08fe3931dc5e0bd08861d8a3fb303f6b8507c81d2be93abde028a85603"
+    },
+    {
+      "source": "makepack/radio/b27d/livemap.bin",
+      "destination": "radio/b27d/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/b27d/ordermap.bin",
+      "destination": "radio/b27d/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/c04a/c04aRjpneng.pac",
+      "destination": "radio/c04a/c04aRjpneng.pac",
+      "size": 76092,
+      "sha256": "d1ab49a0c2f3892c3568e5b43dd274081b5315167ee28e3cd82159a83bd4676d"
+    },
+    {
+      "source": "makepack/radio/c04a/c04aRjpneng.tbl",
+      "destination": "radio/c04a/c04aRjpneng.tbl",
+      "size": 20,
+      "sha256": "25f37cb36982cde7ae6942ebba0770408c557c60775db8566421f4d0090af03d"
+    },
+    {
+      "source": "makepack/radio/c04a/c04aRjpnjpn.pac",
+      "destination": "radio/c04a/c04aRjpnjpn.pac",
+      "size": 85292,
+      "sha256": "a62a3b6ab83fcb6b9e3be61859a025bb5f56c8f964ce9cd1b782601608f3c74f"
+    },
+    {
+      "source": "makepack/radio/c04a/c04aRjpnjpn.tbl",
+      "destination": "radio/c04a/c04aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "ab2442a1720c4adfb28c28f8805a558ddfb332be0174e374d646bf7852325f6f"
+    },
+    {
+      "source": "makepack/radio/c04a/livemap.bin",
+      "destination": "radio/c04a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/c04a/ordermap.bin",
+      "destination": "radio/c04a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/c04b/c04bRjpneng.pac",
+      "destination": "radio/c04b/c04bRjpneng.pac",
+      "size": 79500,
+      "sha256": "cc17790a55353d67a1b96ea95379d9f4610275fbf8040a4009837442790faca1"
+    },
+    {
+      "source": "makepack/radio/c04b/c04bRjpneng.tbl",
+      "destination": "radio/c04b/c04bRjpneng.tbl",
+      "size": 20,
+      "sha256": "69820474cc29e62d1d7a35a43cbd64cf66e2e8c0a4784a698f903ca0c105fb8f"
+    },
+    {
+      "source": "makepack/radio/c04b/c04bRjpnjpn.pac",
+      "destination": "radio/c04b/c04bRjpnjpn.pac",
+      "size": 85596,
+      "sha256": "476aafff71bac5fdd600586a01ab90c1c269006ffd6e0308d7847fd629740a52"
+    },
+    {
+      "source": "makepack/radio/c04b/c04bRjpnjpn.tbl",
+      "destination": "radio/c04b/c04bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "dd53dad123e9756f76e24daa66b29abfebe3426204597279cb8fb112f9e363d8"
+    },
+    {
+      "source": "makepack/radio/c04b/livemap.bin",
+      "destination": "radio/c04b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/c04b/ordermap.bin",
+      "destination": "radio/c04b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/i20b/i20bRjpneng.pac",
+      "destination": "radio/i20b/i20bRjpneng.pac",
+      "size": 76108,
+      "sha256": "4a4cb915b0177bf3b46c4bb58c1c10cd47be9c576dcf2de3956305c7b6fffc46"
+    },
+    {
+      "source": "makepack/radio/i20b/i20bRjpneng.tbl",
+      "destination": "radio/i20b/i20bRjpneng.tbl",
+      "size": 20,
+      "sha256": "5326e93e94a0418f38205037db7d51b17091925f09e58102ba6a15e7024c4cc5"
+    },
+    {
+      "source": "makepack/radio/i20b/i20bRjpnjpn.pac",
+      "destination": "radio/i20b/i20bRjpnjpn.pac",
+      "size": 85868,
+      "sha256": "d5852d8a1228bdab4219804d1dc26b9a067705c4581db02802e16868b965bbc6"
+    },
+    {
+      "source": "makepack/radio/i20b/i20bRjpnjpn.tbl",
+      "destination": "radio/i20b/i20bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "dba5650a619b4423055d38ac49546d7f297c07430675660ea5c69ef696edf8f9"
+    },
+    {
+      "source": "makepack/radio/i20b/livemap.bin",
+      "destination": "radio/i20b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/i20b/ordermap.bin",
+      "destination": "radio/i20b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpneng.pac",
+      "destination": "radio/k13a/k13aRjpneng.pac",
+      "size": 75516,
+      "sha256": "1b4a4fffba56aaefb2eeac5fd4791be944a3648dc126d07a242caad230bee27a"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpneng.tbl",
+      "destination": "radio/k13a/k13aRjpneng.tbl",
+      "size": 20,
+      "sha256": "b42839f8e70fcd42e99caf0aac94aa98d328001636893cd674ead6d317a95f2d"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpnjpn.pac",
+      "destination": "radio/k13a/k13aRjpnjpn.pac",
+      "size": 83724,
+      "sha256": "47f62f4d38e06b83aa008e27f68390a6b0f19cbf518b263f42c975cdf5a64eb6"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpnjpn.tbl",
+      "destination": "radio/k13a/k13aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "8f2d75bcf212dc3733e4bf0fac408a06828e0efc6429d267af20c3378c8c8396"
+    },
+    {
+      "source": "makepack/radio/k13a/livemap.bin",
+      "destination": "radio/k13a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/k13a/ordermap.bin",
+      "destination": "radio/k13a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m01a/livemap.bin",
+      "destination": "radio/m01a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m01a/m01aRjpneng.pac",
+      "destination": "radio/m01a/m01aRjpneng.pac",
+      "size": 174732,
+      "sha256": "4b4630a771ee6385bb8da2ccf9e94867798fe5dd7554462b85b4d2f65ef9848f"
+    },
+    {
+      "source": "makepack/radio/m01a/m01aRjpneng.tbl",
+      "destination": "radio/m01a/m01aRjpneng.tbl",
+      "size": 20,
+      "sha256": "5bc1814fd311d098d0001ba6e9f79e4e3ef858f4c47edcb145238e1992f5dfe2"
+    },
+    {
+      "source": "makepack/radio/m01a/m01aRjpnjpn.pac",
+      "destination": "radio/m01a/m01aRjpnjpn.pac",
+      "size": 370236,
+      "sha256": "772c2259226a3a12d03b182a1d493ab1616deea73947df8b3eec3b12936556d2"
+    },
+    {
+      "source": "makepack/radio/m01a/m01aRjpnjpn.tbl",
+      "destination": "radio/m01a/m01aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "73c6e5dedef1554448e680478b5cfca785fb8710b9e55ad8549d744c704e551a"
+    },
+    {
+      "source": "makepack/radio/m01a/ordermap.bin",
+      "destination": "radio/m01a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m02a/livemap.bin",
+      "destination": "radio/m02a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m02a/m02aRjpneng.pac",
+      "destination": "radio/m02a/m02aRjpneng.pac",
+      "size": 173340,
+      "sha256": "23bd22cb629c6b15712330d9f4f5dfb74916433d3de2e35b7b333bcaefe921c0"
+    },
+    {
+      "source": "makepack/radio/m02a/m02aRjpneng.tbl",
+      "destination": "radio/m02a/m02aRjpneng.tbl",
+      "size": 20,
+      "sha256": "253c71d7a7c668cf4f33a5b16741334049e7e91dd5c1209cbd77757c3a2a5fad"
+    },
+    {
+      "source": "makepack/radio/m02a/m02aRjpnjpn.pac",
+      "destination": "radio/m02a/m02aRjpnjpn.pac",
+      "size": 362444,
+      "sha256": "de18eb5644da3059c51abb6486037b3728ec4d4a0e7c7272af1166fff0266ee2"
+    },
+    {
+      "source": "makepack/radio/m02a/m02aRjpnjpn.tbl",
+      "destination": "radio/m02a/m02aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "d3cc4836ddf384a5f54aba2ad9ae40102420f75be477a89620053e0d1a7652d3"
+    },
+    {
+      "source": "makepack/radio/m02a/ordermap.bin",
+      "destination": "radio/m02a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m03a/livemap.bin",
+      "destination": "radio/m03a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m03a/m03aRjpneng.pac",
+      "destination": "radio/m03a/m03aRjpneng.pac",
+      "size": 240588,
+      "sha256": "21d55745d9496acb7426e439da247cc04242983871b575640a7576e353246734"
+    },
+    {
+      "source": "makepack/radio/m03a/m03aRjpneng.tbl",
+      "destination": "radio/m03a/m03aRjpneng.tbl",
+      "size": 20,
+      "sha256": "f2a30ba0566009fd409a542e1dcb0bb50937e592cd7e583f4d644df94035084b"
+    },
+    {
+      "source": "makepack/radio/m03a/m03aRjpnjpn.pac",
+      "destination": "radio/m03a/m03aRjpnjpn.pac",
+      "size": 537084,
+      "sha256": "a043b580477aaa2d58da35fc9d58867bf3d3359fec66e71e8f3d947e14a9a115"
+    },
+    {
+      "source": "makepack/radio/m03a/m03aRjpnjpn.tbl",
+      "destination": "radio/m03a/m03aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "d902959c720120e68a910af16dd454eebbcd00193a7dfbc527f99099d7745dd6"
+    },
+    {
+      "source": "makepack/radio/m03a/ordermap.bin",
+      "destination": "radio/m03a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m04a/livemap.bin",
+      "destination": "radio/m04a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m04a/m04aRjpneng.pac",
+      "destination": "radio/m04a/m04aRjpneng.pac",
+      "size": 223516,
+      "sha256": "81119619abcef214bbcdca15078f4d97e8111d50b9c8684913f731139768d6c4"
+    },
+    {
+      "source": "makepack/radio/m04a/m04aRjpneng.tbl",
+      "destination": "radio/m04a/m04aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fb3c2c6c82a3c8311c17e0fb682ddd43d5e1a5e239aebba8b81329668886709b"
+    },
+    {
+      "source": "makepack/radio/m04a/m04aRjpnjpn.pac",
+      "destination": "radio/m04a/m04aRjpnjpn.pac",
+      "size": 488060,
+      "sha256": "6736c9b30b5896f0ca951c3dae02f74e6f5a15b1aa428f65ca4062bdfbc8ee84"
+    },
+    {
+      "source": "makepack/radio/m04a/m04aRjpnjpn.tbl",
+      "destination": "radio/m04a/m04aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "28a0633d3992ee077d1f7ada387cf85d798c8c5396c598fc9ef5f1caa0070963"
+    },
+    {
+      "source": "makepack/radio/m04a/ordermap.bin",
+      "destination": "radio/m04a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m05a/livemap.bin",
+      "destination": "radio/m05a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m05a/m05aRjpneng.pac",
+      "destination": "radio/m05a/m05aRjpneng.pac",
+      "size": 272780,
+      "sha256": "40d86071ddc099a406eb59ce5b0ac4c395ca97b52f16dbdfbff582ce19dffb0f"
+    },
+    {
+      "source": "makepack/radio/m05a/m05aRjpneng.tbl",
+      "destination": "radio/m05a/m05aRjpneng.tbl",
+      "size": 20,
+      "sha256": "b6ad7487f5cd10503053016eeca991280b52b1b7b9958325c00c83a89bf30f2c"
+    },
+    {
+      "source": "makepack/radio/m05a/m05aRjpnjpn.pac",
+      "destination": "radio/m05a/m05aRjpnjpn.pac",
+      "size": 530396,
+      "sha256": "ee1db77caf109b883c37ff4096ec1170982f7c1b81bf4d570329b5a3d9f2b26b"
+    },
+    {
+      "source": "makepack/radio/m05a/m05aRjpnjpn.tbl",
+      "destination": "radio/m05a/m05aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "3df8f1ac61bdf02294d36a5599b5c3b144819dd4de9679d3880e625002da4113"
+    },
+    {
+      "source": "makepack/radio/m05a/ordermap.bin",
+      "destination": "radio/m05a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m06a/livemap.bin",
+      "destination": "radio/m06a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m06a/m06aRjpneng.pac",
+      "destination": "radio/m06a/m06aRjpneng.pac",
+      "size": 273948,
+      "sha256": "d4dd35aa4742a031b59881e0fb8ae4d8c2780c0bca089248cc33a9337269b5b3"
+    },
+    {
+      "source": "makepack/radio/m06a/m06aRjpneng.tbl",
+      "destination": "radio/m06a/m06aRjpneng.tbl",
+      "size": 20,
+      "sha256": "40a3c0f52fd78853ae83369810ac8435e289182a5ede57dcc2a12028d68e5608"
+    },
+    {
+      "source": "makepack/radio/m06a/m06aRjpnjpn.pac",
+      "destination": "radio/m06a/m06aRjpnjpn.pac",
+      "size": 556604,
+      "sha256": "3a93f79a273500d496cced0d94a69192826dd9408312bd5d60bcb86b378ff4d3"
+    },
+    {
+      "source": "makepack/radio/m06a/m06aRjpnjpn.tbl",
+      "destination": "radio/m06a/m06aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "e049b4479e26def26b52763495ad5a4abfbcadd0439efe6cceb424658cc976e4"
+    },
+    {
+      "source": "makepack/radio/m06a/ordermap.bin",
+      "destination": "radio/m06a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m07a/livemap.bin",
+      "destination": "radio/m07a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m07a/m07aRjpneng.pac",
+      "destination": "radio/m07a/m07aRjpneng.pac",
+      "size": 281868,
+      "sha256": "367f521b6111e8f1a0205adc62b792d3f435c8a10601b982117f01c32fa24ad6"
+    },
+    {
+      "source": "makepack/radio/m07a/m07aRjpneng.tbl",
+      "destination": "radio/m07a/m07aRjpneng.tbl",
+      "size": 20,
+      "sha256": "14059f748a26d136592b3666abce41f90b444f2e9db94a609bb259520ebcef7e"
+    },
+    {
+      "source": "makepack/radio/m07a/m07aRjpnjpn.pac",
+      "destination": "radio/m07a/m07aRjpnjpn.pac",
+      "size": 580940,
+      "sha256": "87774b99bcf5892527c112453641da8b204da9ca5316302cd23d53bfaaa530ab"
+    },
+    {
+      "source": "makepack/radio/m07a/m07aRjpnjpn.tbl",
+      "destination": "radio/m07a/m07aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "a661325067298ca34a4e32120ebadfbf82f64f7575428074f48247eca71572ca"
+    },
+    {
+      "source": "makepack/radio/m07a/ordermap.bin",
+      "destination": "radio/m07a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m08a/livemap.bin",
+      "destination": "radio/m08a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m08a/m08aRjpneng.pac",
+      "destination": "radio/m08a/m08aRjpneng.pac",
+      "size": 243404,
+      "sha256": "00dab04decab059219e48c0fbff82c26cd3865707429b6a5b0baf5e96306aacb"
+    },
+    {
+      "source": "makepack/radio/m08a/m08aRjpneng.tbl",
+      "destination": "radio/m08a/m08aRjpneng.tbl",
+      "size": 20,
+      "sha256": "2aa6771381d1aadee9a9fe023c2021dffc89ae1fae4fe3e3480e9a1d95621fa7"
+    },
+    {
+      "source": "makepack/radio/m08a/m08aRjpnjpn.pac",
+      "destination": "radio/m08a/m08aRjpnjpn.pac",
+      "size": 507276,
+      "sha256": "5f319012383db01e2904b04c9d077fba85800a188f82ac8ec10de44bbec369fe"
+    },
+    {
+      "source": "makepack/radio/m08a/m08aRjpnjpn.tbl",
+      "destination": "radio/m08a/m08aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "53631fa2fa104204025d918436f6d2107d33d7a6c1f55825c226c6a07f48b484"
+    },
+    {
+      "source": "makepack/radio/m08a/ordermap.bin",
+      "destination": "radio/m08a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m09a/livemap.bin",
+      "destination": "radio/m09a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m09a/m09aRjpneng.pac",
+      "destination": "radio/m09a/m09aRjpneng.pac",
+      "size": 331900,
+      "sha256": "5f724a81c6c3361cd34ed22e4dcea9008f372be5382b4ee1f2dec98e467fd152"
+    },
+    {
+      "source": "makepack/radio/m09a/m09aRjpneng.tbl",
+      "destination": "radio/m09a/m09aRjpneng.tbl",
+      "size": 20,
+      "sha256": "29cd6328645f338f3a94fb47ed5fe323106b3f99767a6f05e86fc6ae20dfb50a"
+    },
+    {
+      "source": "makepack/radio/m09a/m09aRjpnjpn.pac",
+      "destination": "radio/m09a/m09aRjpnjpn.pac",
+      "size": 654460,
+      "sha256": "bea1b1829966e1ecfa847e535efa8c97a471e930828c7a7a10d2f0c278ab7d97"
+    },
+    {
+      "source": "makepack/radio/m09a/m09aRjpnjpn.tbl",
+      "destination": "radio/m09a/m09aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "92cdee85455a4cafb28abf982ccd120b84ca0bec630b86190571c2032b01d3be"
+    },
+    {
+      "source": "makepack/radio/m09a/ordermap.bin",
+      "destination": "radio/m09a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m10a/livemap.bin",
+      "destination": "radio/m10a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m10a/m10aRjpneng.pac",
+      "destination": "radio/m10a/m10aRjpneng.pac",
+      "size": 234012,
+      "sha256": "93b4f7ca7aee38b675c8976fec08b1b2551e5ac95035667d65a463f21f160904"
+    },
+    {
+      "source": "makepack/radio/m10a/m10aRjpneng.tbl",
+      "destination": "radio/m10a/m10aRjpneng.tbl",
+      "size": 20,
+      "sha256": "835d841d86c677933f392fd1c7763b2bbb62784ce2e1d932b96294649135e5b5"
+    },
+    {
+      "source": "makepack/radio/m10a/m10aRjpnjpn.pac",
+      "destination": "radio/m10a/m10aRjpnjpn.pac",
+      "size": 475180,
+      "sha256": "c57b5a18829ac43303c3cf36f0eda800444f1d96cf7829578db13b314ee0ff51"
+    },
+    {
+      "source": "makepack/radio/m10a/m10aRjpnjpn.tbl",
+      "destination": "radio/m10a/m10aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "dfe0ada7f74a5b0fca1fea53bd6031389343f13b3547c95d076b7b28eaa4a284"
+    },
+    {
+      "source": "makepack/radio/m10a/ordermap.bin",
+      "destination": "radio/m10a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m11a/livemap.bin",
+      "destination": "radio/m11a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m11a/m11aRjpneng.pac",
+      "destination": "radio/m11a/m11aRjpneng.pac",
+      "size": 267116,
+      "sha256": "f3bc7ca73c7403933f81af3a11554c2781f5a73f3ca9fd8866193dceb9f92ab0"
+    },
+    {
+      "source": "makepack/radio/m11a/m11aRjpneng.tbl",
+      "destination": "radio/m11a/m11aRjpneng.tbl",
+      "size": 20,
+      "sha256": "b4ddb9f71498c0beddb2ef1811e470ef9eed7ce54b6efe694620069b58df2a26"
+    },
+    {
+      "source": "makepack/radio/m11a/m11aRjpnjpn.pac",
+      "destination": "radio/m11a/m11aRjpnjpn.pac",
+      "size": 580764,
+      "sha256": "e8335dc59bd9617d910519391e8e096c4372c3a19baf9d34c48549423d2bc592"
+    },
+    {
+      "source": "makepack/radio/m11a/m11aRjpnjpn.tbl",
+      "destination": "radio/m11a/m11aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "4ea2e8645bf9111c44c56b20502032b84e493f329c8b41d4db3f02b1d9b89eae"
+    },
+    {
+      "source": "makepack/radio/m11a/ordermap.bin",
+      "destination": "radio/m11a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m11b/livemap.bin",
+      "destination": "radio/m11b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m11b/m11bRjpneng.pac",
+      "destination": "radio/m11b/m11bRjpneng.pac",
+      "size": 262604,
+      "sha256": "efde2f9ffd7efd299fffc9358f3844f55695528d5d5e648eabb1e9e4e0b098b7"
+    },
+    {
+      "source": "makepack/radio/m11b/m11bRjpneng.tbl",
+      "destination": "radio/m11b/m11bRjpneng.tbl",
+      "size": 20,
+      "sha256": "916d703e7bbabd7c77c9fef28fb428dd08a7a93a15fe23f904e57e11561fc873"
+    },
+    {
+      "source": "makepack/radio/m11b/m11bRjpnjpn.pac",
+      "destination": "radio/m11b/m11bRjpnjpn.pac",
+      "size": 575852,
+      "sha256": "86b672de8a88f404dc60ade7442c013997a39d4be3f3f9f8197aa63c91191720"
+    },
+    {
+      "source": "makepack/radio/m11b/m11bRjpnjpn.tbl",
+      "destination": "radio/m11b/m11bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "c4240fae55b7f9c5f7ad6375f6084a7a4d33d426068e150701ec67ff4aafa6d0"
+    },
+    {
+      "source": "makepack/radio/m11b/ordermap.bin",
+      "destination": "radio/m11b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m12a/livemap.bin",
+      "destination": "radio/m12a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m12a/m12aRjpneng.pac",
+      "destination": "radio/m12a/m12aRjpneng.pac",
+      "size": 266892,
+      "sha256": "c98f445a002d35955666a2fdf0c71ef6170495faf6484dfc09d665f61f1210e8"
+    },
+    {
+      "source": "makepack/radio/m12a/m12aRjpneng.tbl",
+      "destination": "radio/m12a/m12aRjpneng.tbl",
+      "size": 20,
+      "sha256": "780f4217fc03e5f91e28217b3e451fca26636cdc2fd4fad91973cca559e300b0"
+    },
+    {
+      "source": "makepack/radio/m12a/m12aRjpnjpn.pac",
+      "destination": "radio/m12a/m12aRjpnjpn.pac",
+      "size": 555660,
+      "sha256": "7213736f1adfc9621caa3375d2ab04e0b7bf87d6de1f396384d3f139345c5e5c"
+    },
+    {
+      "source": "makepack/radio/m12a/m12aRjpnjpn.tbl",
+      "destination": "radio/m12a/m12aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "5825a2f6f1876d171afc14d0ca8629393af149c4f091c349664fd98c09b24676"
+    },
+    {
+      "source": "makepack/radio/m12a/ordermap.bin",
+      "destination": "radio/m12a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m12b/livemap.bin",
+      "destination": "radio/m12b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m12b/m12bRjpneng.pac",
+      "destination": "radio/m12b/m12bRjpneng.pac",
+      "size": 260268,
+      "sha256": "75c2e015296a8d812500a64cabeecfe4e39bc36122285ca67f0d0c92319dbcae"
+    },
+    {
+      "source": "makepack/radio/m12b/m12bRjpneng.tbl",
+      "destination": "radio/m12b/m12bRjpneng.tbl",
+      "size": 20,
+      "sha256": "e39bba190a0258caae7b0d7e9c6e9aa8b65440d5ab47e8bc53fa0a20504bc550"
+    },
+    {
+      "source": "makepack/radio/m12b/m12bRjpnjpn.pac",
+      "destination": "radio/m12b/m12bRjpnjpn.pac",
+      "size": 506716,
+      "sha256": "c83e68bfd9c3d5fb89704816500fad290ff3ef59d31dd281346728c086f3fa5b"
+    },
+    {
+      "source": "makepack/radio/m12b/m12bRjpnjpn.tbl",
+      "destination": "radio/m12b/m12bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "96aba515a2e7e3ad7ca94a21f457da85909fbea9d659ecc185623664d1161f71"
+    },
+    {
+      "source": "makepack/radio/m12b/ordermap.bin",
+      "destination": "radio/m12b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m13a/livemap.bin",
+      "destination": "radio/m13a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m13a/m13aRjpneng.pac",
+      "destination": "radio/m13a/m13aRjpneng.pac",
+      "size": 270476,
+      "sha256": "b7c488c16be5bb45b2eb9a2632bc7a6247aefce20e95a9b955633bbc086dde47"
+    },
+    {
+      "source": "makepack/radio/m13a/m13aRjpneng.tbl",
+      "destination": "radio/m13a/m13aRjpneng.tbl",
+      "size": 20,
+      "sha256": "c216674d064f13b83c7d06e3e669f34f52d43768902aeb35c433b5bc794fae44"
+    },
+    {
+      "source": "makepack/radio/m13a/m13aRjpnjpn.pac",
+      "destination": "radio/m13a/m13aRjpnjpn.pac",
+      "size": 573052,
+      "sha256": "e38990bdd4291dadd14174c99322522141f48037043e2eed7f35a53aace22811"
+    },
+    {
+      "source": "makepack/radio/m13a/m13aRjpnjpn.tbl",
+      "destination": "radio/m13a/m13aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9b11fff0aa0ece54924d6e0c6163e7f6ddb5ba4296de0c14b006ed273c1675ad"
+    },
+    {
+      "source": "makepack/radio/m13a/ordermap.bin",
+      "destination": "radio/m13a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m14a/livemap.bin",
+      "destination": "radio/m14a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m14a/m14aRjpneng.pac",
+      "destination": "radio/m14a/m14aRjpneng.pac",
+      "size": 253420,
+      "sha256": "4fc080277b3f82670b6f99ebd98efdafdeb12167cc96f1dfc377c70149d9778d"
+    },
+    {
+      "source": "makepack/radio/m14a/m14aRjpneng.tbl",
+      "destination": "radio/m14a/m14aRjpneng.tbl",
+      "size": 20,
+      "sha256": "0a12a68abb90f5f38023cb3e551e191a722558dcba3097c8f2f14facb06a8985"
+    },
+    {
+      "source": "makepack/radio/m14a/m14aRjpnjpn.pac",
+      "destination": "radio/m14a/m14aRjpnjpn.pac",
+      "size": 538444,
+      "sha256": "d59f31c9f0c3d4968865066f20801e731656ed4f45834b95aff905fd620de588"
+    },
+    {
+      "source": "makepack/radio/m14a/m14aRjpnjpn.tbl",
+      "destination": "radio/m14a/m14aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "757afbbf433ffa0205660cd01da863df3707e3ae48e26a5f66d6c7b983c5a284"
+    },
+    {
+      "source": "makepack/radio/m14a/ordermap.bin",
+      "destination": "radio/m14a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m15a/livemap.bin",
+      "destination": "radio/m15a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m15a/m15aRjpneng.pac",
+      "destination": "radio/m15a/m15aRjpneng.pac",
+      "size": 188812,
+      "sha256": "365a57745e6cf37f2bd9e35ebb0cf00f0e7492239ff24ba5c93054b7ffd54daa"
+    },
+    {
+      "source": "makepack/radio/m15a/m15aRjpneng.tbl",
+      "destination": "radio/m15a/m15aRjpneng.tbl",
+      "size": 20,
+      "sha256": "a3f7fb87b300949f4aa6df816f6a13793e2ad7ab93f2e3c6707796152fad60ce"
+    },
+    {
+      "source": "makepack/radio/m15a/m15aRjpnjpn.pac",
+      "destination": "radio/m15a/m15aRjpnjpn.pac",
+      "size": 428780,
+      "sha256": "cc17e10c35fc358dcd252e287fa03d90a425d402bff3b5274c5c8d7f96d5633b"
+    },
+    {
+      "source": "makepack/radio/m15a/m15aRjpnjpn.tbl",
+      "destination": "radio/m15a/m15aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "6e36c8ace555e4e75c0ad382a20c27660cf26d2fc6860651db16d695cc655bf1"
+    },
+    {
+      "source": "makepack/radio/m15a/ordermap.bin",
+      "destination": "radio/m15a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m16a/livemap.bin",
+      "destination": "radio/m16a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpneng.pac",
+      "destination": "radio/m16a/m16aRjpneng.pac",
+      "size": 324492,
+      "sha256": "3f61f0d264aa2afc7d4dda5b1000bdcb6ac41a9a06e15b61022de4b7bce3d2b0"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpneng.tbl",
+      "destination": "radio/m16a/m16aRjpneng.tbl",
+      "size": 20,
+      "sha256": "77b7f4bc90d9ce0ba0e15d7316159b839fca7044b7c312e6f683ddea8912bc2e"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpnjpn.pac",
+      "destination": "radio/m16a/m16aRjpnjpn.pac",
+      "size": 637212,
+      "sha256": "b5617c81f7344ea950b8f0470e4303e0b51ee16be4c752463c47b6574876c08b"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpnjpn.tbl",
+      "destination": "radio/m16a/m16aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "11f970263acda8b8b4ea8cb4cf9809b9313d1de3a2f2a05dbbdaa2a8de67a659"
+    },
+    {
+      "source": "makepack/radio/m16a/ordermap.bin",
+      "destination": "radio/m16a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m16b/livemap.bin",
+      "destination": "radio/m16b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpneng.pac",
+      "destination": "radio/m16b/m16bRjpneng.pac",
+      "size": 335884,
+      "sha256": "4932f9b5c8c5bc4a2b7eb248b0f8b7afca5e55e53c8612c4f7114d8b55bb7f70"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpneng.tbl",
+      "destination": "radio/m16b/m16bRjpneng.tbl",
+      "size": 20,
+      "sha256": "5a9c376189c2f9bb8cf4e9d1c9290383056191cd679fec8e5b00ca03b7671276"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpnjpn.pac",
+      "destination": "radio/m16b/m16bRjpnjpn.pac",
+      "size": 679676,
+      "sha256": "6b6978d42226831f3f46091850a88206adf88c94b9a7a32ecdcc86b419e88144"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpnjpn.tbl",
+      "destination": "radio/m16b/m16bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "af40ae82fa61d7d7118bdf0719aa4945f0b0c25f88e37d923ad279af52ed16c4"
+    },
+    {
+      "source": "makepack/radio/m16b/ordermap.bin",
+      "destination": "radio/m16b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m17a/livemap.bin",
+      "destination": "radio/m17a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m17a/m17aRjpneng.pac",
+      "destination": "radio/m17a/m17aRjpneng.pac",
+      "size": 256332,
+      "sha256": "396e60148f2375d0c04ce7ccd5e24f6eaaf56a5aa1265bb1430e48829e5277ca"
+    },
+    {
+      "source": "makepack/radio/m17a/m17aRjpneng.tbl",
+      "destination": "radio/m17a/m17aRjpneng.tbl",
+      "size": 20,
+      "sha256": "caef72a080db9b4fc7f34da7491a69f07292cdf7c0b68f19de94b43bf0e0646c"
+    },
+    {
+      "source": "makepack/radio/m17a/m17aRjpnjpn.pac",
+      "destination": "radio/m17a/m17aRjpnjpn.pac",
+      "size": 524844,
+      "sha256": "ba79d1b2f119c5e616d64ad1215c07cafd15d067ebcaabfdb3aad0c521ae4852"
+    },
+    {
+      "source": "makepack/radio/m17a/m17aRjpnjpn.tbl",
+      "destination": "radio/m17a/m17aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "0e13b2361bebdf22cc88139651c3a59b8a5cb504c487338f9d473c7b46ac47dd"
+    },
+    {
+      "source": "makepack/radio/m17a/ordermap.bin",
+      "destination": "radio/m17a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m18a/livemap.bin",
+      "destination": "radio/m18a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpneng.pac",
+      "destination": "radio/m18a/m18aRjpneng.pac",
+      "size": 234396,
+      "sha256": "98e41bb68867ff4ede8ed5c53da2ca02a9b1c76761c1ad92cb4a45e580a45ed6"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpneng.tbl",
+      "destination": "radio/m18a/m18aRjpneng.tbl",
+      "size": 20,
+      "sha256": "7571b34165e6e7b5b577db8267b350f329413c5453f2a05930f9bdea83a1d319"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpnjpn.pac",
+      "destination": "radio/m18a/m18aRjpnjpn.pac",
+      "size": 546908,
+      "sha256": "c72be3b357f81d18510845cc222e0ef6802bf0f7473fa9195c3ca33f49022b84"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpnjpn.tbl",
+      "destination": "radio/m18a/m18aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "27810c304e9d551e0f9b5b32ab0f0f368fceb1871de42dc1fdf3f392d97ba57c"
+    },
+    {
+      "source": "makepack/radio/m18a/ordermap.bin",
+      "destination": "radio/m18a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m18b/livemap.bin",
+      "destination": "radio/m18b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m18b/m18bRjpneng.pac",
+      "destination": "radio/m18b/m18bRjpneng.pac",
+      "size": 179100,
+      "sha256": "7fa2598bb82437928e82fb6df509dbc0b3c6dd5e777a4011018cbfbccfbea9ab"
+    },
+    {
+      "source": "makepack/radio/m18b/m18bRjpneng.tbl",
+      "destination": "radio/m18b/m18bRjpneng.tbl",
+      "size": 20,
+      "sha256": "0844b64bae7c65d73d35a68c976c925ef9658a8c6ecdbc1fe907d23ee697ad87"
+    },
+    {
+      "source": "makepack/radio/m18b/m18bRjpnjpn.pac",
+      "destination": "radio/m18b/m18bRjpnjpn.pac",
+      "size": 368956,
+      "sha256": "5c5ef0e1ded208638a1dc40bed68df2bc49775772db4cb6eaff134fff281a7e2"
+    },
+    {
+      "source": "makepack/radio/m18b/m18bRjpnjpn.tbl",
+      "destination": "radio/m18b/m18bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "5c19c6e7609e0f5d1a9392f3c6b2fe89cc601563e6e2e072114e6195a6f4ff61"
+    },
+    {
+      "source": "makepack/radio/m18b/ordermap.bin",
+      "destination": "radio/m18b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m19a/livemap.bin",
+      "destination": "radio/m19a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m19a/m19aRjpneng.pac",
+      "destination": "radio/m19a/m19aRjpneng.pac",
+      "size": 113500,
+      "sha256": "c1e634239200b101b1053fdba360a68861d0905020bbdf2bbbf18a152d359bfa"
+    },
+    {
+      "source": "makepack/radio/m19a/m19aRjpneng.tbl",
+      "destination": "radio/m19a/m19aRjpneng.tbl",
+      "size": 20,
+      "sha256": "19c17ec596c6e533c793046b73a2cc890c68517d793dd123b385b638b839930f"
+    },
+    {
+      "source": "makepack/radio/m19a/m19aRjpnjpn.pac",
+      "destination": "radio/m19a/m19aRjpnjpn.pac",
+      "size": 270748,
+      "sha256": "4075983c3823a2be4ba5cf9d5b408010ec7efe58f289da9e448b85a8497e5f5d"
+    },
+    {
+      "source": "makepack/radio/m19a/m19aRjpnjpn.tbl",
+      "destination": "radio/m19a/m19aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "073bc61c2021f0e8d821ef17b2676463eaeae170342dc3220f3e572ff8b312fe"
+    },
+    {
+      "source": "makepack/radio/m19a/ordermap.bin",
+      "destination": "radio/m19a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m20a/livemap.bin",
+      "destination": "radio/m20a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m20a/m20aRjpneng.pac",
+      "destination": "radio/m20a/m20aRjpneng.pac",
+      "size": 272844,
+      "sha256": "c3a70a040bb0660e461a410abd27a56e48494d8eda6ececeb67cdc136ba2c479"
+    },
+    {
+      "source": "makepack/radio/m20a/m20aRjpneng.tbl",
+      "destination": "radio/m20a/m20aRjpneng.tbl",
+      "size": 20,
+      "sha256": "77c135c7e2f46a4a6f72c748353243aa4755cf58229bb9163c81e8dd5c27f915"
+    },
+    {
+      "source": "makepack/radio/m20a/m20aRjpnjpn.pac",
+      "destination": "radio/m20a/m20aRjpnjpn.pac",
+      "size": 593964,
+      "sha256": "8df19546a2eafda1520477e1e3ab194a83d781749f719f4d5e9d8cf18fa983fa"
+    },
+    {
+      "source": "makepack/radio/m20a/m20aRjpnjpn.tbl",
+      "destination": "radio/m20a/m20aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "b9b16f5f65b26c8949070fee392d78bb18bea5dfc290e0d8f2481e329e490d2c"
+    },
+    {
+      "source": "makepack/radio/m20a/ordermap.bin",
+      "destination": "radio/m20a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m21a/livemap.bin",
+      "destination": "radio/m21a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m21a/m21aRjpneng.pac",
+      "destination": "radio/m21a/m21aRjpneng.pac",
+      "size": 119052,
+      "sha256": "194ca35f13f3ccde5f9870dd867f0b67dfa392c6fe262b11fb6691c727c3172b"
+    },
+    {
+      "source": "makepack/radio/m21a/m21aRjpneng.tbl",
+      "destination": "radio/m21a/m21aRjpneng.tbl",
+      "size": 20,
+      "sha256": "2175e014ab7df065a6f04aef3a17246fa35be46d549ea2a79080498b29b1c9c5"
+    },
+    {
+      "source": "makepack/radio/m21a/m21aRjpnjpn.pac",
+      "destination": "radio/m21a/m21aRjpnjpn.pac",
+      "size": 302172,
+      "sha256": "517c3a900bd48d0937a5fe1bcdefb2fa214b5bf1299de1ae120f710816c9b820"
+    },
+    {
+      "source": "makepack/radio/m21a/m21aRjpnjpn.tbl",
+      "destination": "radio/m21a/m21aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "ae92dd862c7c4f98b630f85e9ef57296d42f538ee7afd32ca8b8fcb24f9c7254"
+    },
+    {
+      "source": "makepack/radio/m21a/ordermap.bin",
+      "destination": "radio/m21a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m22a/livemap.bin",
+      "destination": "radio/m22a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m22a/m22aRjpneng.pac",
+      "destination": "radio/m22a/m22aRjpneng.pac",
+      "size": 219820,
+      "sha256": "95a8e98be0fc178a768482c7183778d73943419bfef4f2738b464fd98e9816a0"
+    },
+    {
+      "source": "makepack/radio/m22a/m22aRjpneng.tbl",
+      "destination": "radio/m22a/m22aRjpneng.tbl",
+      "size": 20,
+      "sha256": "887cffb35d77c600910fdf0f1cb630bba6aee054d4174970787ea71c46587517"
+    },
+    {
+      "source": "makepack/radio/m22a/m22aRjpnjpn.pac",
+      "destination": "radio/m22a/m22aRjpnjpn.pac",
+      "size": 425180,
+      "sha256": "a00d31a74c8abff44a2e9aa07765151d6020db924609db7d5ad68a1a17fc4b2d"
+    },
+    {
+      "source": "makepack/radio/m22a/m22aRjpnjpn.tbl",
+      "destination": "radio/m22a/m22aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "0467c42195b7de7a1e8df076ea6bdd4f101341de197913e720354e164475974f"
+    },
+    {
+      "source": "makepack/radio/m22a/ordermap.bin",
+      "destination": "radio/m22a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m23a/livemap.bin",
+      "destination": "radio/m23a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m23a/m23aRjpneng.pac",
+      "destination": "radio/m23a/m23aRjpneng.pac",
+      "size": 247420,
+      "sha256": "a90228884f5bc18cc97620a5bd39f626a9b03a340a0da15e66bd22573d7d5c08"
+    },
+    {
+      "source": "makepack/radio/m23a/m23aRjpneng.tbl",
+      "destination": "radio/m23a/m23aRjpneng.tbl",
+      "size": 20,
+      "sha256": "4d28b8b510998371754854f596943239464d9c27b55d5430835d11952cd6c07c"
+    },
+    {
+      "source": "makepack/radio/m23a/m23aRjpnjpn.pac",
+      "destination": "radio/m23a/m23aRjpnjpn.pac",
+      "size": 496844,
+      "sha256": "5d0d21004acffa5f70c256659983cdb6f61c1a5067c67142940e8f971b3e728e"
+    },
+    {
+      "source": "makepack/radio/m23a/m23aRjpnjpn.tbl",
+      "destination": "radio/m23a/m23aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "64f12d8cdc37799e736c81cd4e735752db27efa2392162a88e8658676fd86734"
+    },
+    {
+      "source": "makepack/radio/m23a/ordermap.bin",
+      "destination": "radio/m23a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m24a/livemap.bin",
+      "destination": "radio/m24a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m24a/m24aRjpneng.pac",
+      "destination": "radio/m24a/m24aRjpneng.pac",
+      "size": 226092,
+      "sha256": "83bf56b2d80a66653a383b81deb80b11f395b839ab8405ea18033b38a9c8e5c9"
+    },
+    {
+      "source": "makepack/radio/m24a/m24aRjpneng.tbl",
+      "destination": "radio/m24a/m24aRjpneng.tbl",
+      "size": 20,
+      "sha256": "509bf759e459fb6bf106cad92d916848b28b793b9238f42fe4600fab99358ba3"
+    },
+    {
+      "source": "makepack/radio/m24a/m24aRjpnjpn.pac",
+      "destination": "radio/m24a/m24aRjpnjpn.pac",
+      "size": 460236,
+      "sha256": "79f50b82efc896136ce9459ea01cf52f5555da5be815969ffc9957a4081250a2"
+    },
+    {
+      "source": "makepack/radio/m24a/m24aRjpnjpn.tbl",
+      "destination": "radio/m24a/m24aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "94c991cc030d60c917a379b16ddb9369246aff919dcc9332afac84fd2b3cba22"
+    },
+    {
+      "source": "makepack/radio/m24a/ordermap.bin",
+      "destination": "radio/m24a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m25a/livemap.bin",
+      "destination": "radio/m25a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m25a/m25aRjpneng.pac",
+      "destination": "radio/m25a/m25aRjpneng.pac",
+      "size": 278956,
+      "sha256": "6b72788501fd0c28b78636864943821361c8aff8e4539102120bc1c3dcd87e8d"
+    },
+    {
+      "source": "makepack/radio/m25a/m25aRjpneng.tbl",
+      "destination": "radio/m25a/m25aRjpneng.tbl",
+      "size": 20,
+      "sha256": "4f7b0d1e2ac10cadcb179c2f163b7af3ae4a3d5face7047dd84c6df960e6c7c5"
+    },
+    {
+      "source": "makepack/radio/m25a/m25aRjpnjpn.pac",
+      "destination": "radio/m25a/m25aRjpnjpn.pac",
+      "size": 568316,
+      "sha256": "8b2f40459d04b01bdd9e5a389bb867ba4fac3a5bd1f6b5e83d71c93a1af56dad"
+    },
+    {
+      "source": "makepack/radio/m25a/m25aRjpnjpn.tbl",
+      "destination": "radio/m25a/m25aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9205bcfc5b0bd4f94ec7588f6528a7ff19a80db0bd539035a8be4366c189a101"
+    },
+    {
+      "source": "makepack/radio/m25a/ordermap.bin",
+      "destination": "radio/m25a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m26a/livemap.bin",
+      "destination": "radio/m26a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m26a/m26aRjpneng.pac",
+      "destination": "radio/m26a/m26aRjpneng.pac",
+      "size": 254188,
+      "sha256": "c644229f6ce67f49a7ff2e1f2a7b4ebc8844f0f0a50e1b9a26367b44f9c0a308"
+    },
+    {
+      "source": "makepack/radio/m26a/m26aRjpneng.tbl",
+      "destination": "radio/m26a/m26aRjpneng.tbl",
+      "size": 20,
+      "sha256": "84f9beef2827034fbe972225d80dd529ddb1b9dd99328f21f7a7a759593917f7"
+    },
+    {
+      "source": "makepack/radio/m26a/m26aRjpnjpn.pac",
+      "destination": "radio/m26a/m26aRjpnjpn.pac",
+      "size": 529692,
+      "sha256": "0d23d9b13c7be027761a807d1efc181ac9a19f4d823321f28815d5622827a0cd"
+    },
+    {
+      "source": "makepack/radio/m26a/m26aRjpnjpn.tbl",
+      "destination": "radio/m26a/m26aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "8ce346af99b4fffb3e98d2b5221d1854178f2b94842def1aeaa9bf1924130d09"
+    },
+    {
+      "source": "makepack/radio/m26a/ordermap.bin",
+      "destination": "radio/m26a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m27a/livemap.bin",
+      "destination": "radio/m27a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpneng.pac",
+      "destination": "radio/m27a/m27aRjpneng.pac",
+      "size": 274492,
+      "sha256": "bea46b9d339e46831e353f6e0e0145f7af338d8480638a662066a4fb24c35e4d"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpneng.tbl",
+      "destination": "radio/m27a/m27aRjpneng.tbl",
+      "size": 20,
+      "sha256": "94d4db11b549b6ade3af997c7354d1df20a6d562cd38255fc160ddd3d0754ce5"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpnjpn.pac",
+      "destination": "radio/m27a/m27aRjpnjpn.pac",
+      "size": 597036,
+      "sha256": "c1e4febb69fa2ddeeee65a6e6a7fabae2695c385d9fc7f91204f3cdaf874f94c"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpnjpn.tbl",
+      "destination": "radio/m27a/m27aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1c35a66b5219368fc57f690304af40ae44a92c5590b186933a8e510761ee8146"
+    },
+    {
+      "source": "makepack/radio/m27a/ordermap.bin",
+      "destination": "radio/m27a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/m27b/livemap.bin",
+      "destination": "radio/m27b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpneng.pac",
+      "destination": "radio/m27b/m27bRjpneng.pac",
+      "size": 236796,
+      "sha256": "73aab5b78fc13d829ab7fcf56181660624458b26a96c45e5b8275a08356b3f4d"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpneng.tbl",
+      "destination": "radio/m27b/m27bRjpneng.tbl",
+      "size": 20,
+      "sha256": "4aa9b9d568fc624cb87ac2aefa9575b524eded1531ad349d678f500daefaddd8"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpnjpn.pac",
+      "destination": "radio/m27b/m27bRjpnjpn.pac",
+      "size": 495580,
+      "sha256": "7f68125147aedfc4e0b8bb0c47a0ef225ade979a88b6dc85f21602a3639262e4"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpnjpn.tbl",
+      "destination": "radio/m27b/m27bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "cd4798afe288156649a7fde6b54119ce6d14ba282f0786fbebf1e00d5c68fd24"
+    },
+    {
+      "source": "makepack/radio/m27b/ordermap.bin",
+      "destination": "radio/m27b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n01a/livemap.bin",
+      "destination": "radio/n01a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n01a/n01aRjpneng.pac",
+      "destination": "radio/n01a/n01aRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n01a/n01aRjpneng.tbl",
+      "destination": "radio/n01a/n01aRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n01a/n01aRjpnjpn.pac",
+      "destination": "radio/n01a/n01aRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n01a/n01aRjpnjpn.tbl",
+      "destination": "radio/n01a/n01aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n01a/ordermap.bin",
+      "destination": "radio/n01a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n02a/livemap.bin",
+      "destination": "radio/n02a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n02a/n02aRjpneng.pac",
+      "destination": "radio/n02a/n02aRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n02a/n02aRjpneng.tbl",
+      "destination": "radio/n02a/n02aRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n02a/n02aRjpnjpn.pac",
+      "destination": "radio/n02a/n02aRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n02a/n02aRjpnjpn.tbl",
+      "destination": "radio/n02a/n02aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n02a/ordermap.bin",
+      "destination": "radio/n02a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n03a/livemap.bin",
+      "destination": "radio/n03a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n03a/n03aRjpneng.pac",
+      "destination": "radio/n03a/n03aRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n03a/n03aRjpneng.tbl",
+      "destination": "radio/n03a/n03aRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n03a/n03aRjpnjpn.pac",
+      "destination": "radio/n03a/n03aRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n03a/n03aRjpnjpn.tbl",
+      "destination": "radio/n03a/n03aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n03a/ordermap.bin",
+      "destination": "radio/n03a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n03b/livemap.bin",
+      "destination": "radio/n03b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n03b/n03bRjpneng.pac",
+      "destination": "radio/n03b/n03bRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n03b/n03bRjpneng.tbl",
+      "destination": "radio/n03b/n03bRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n03b/n03bRjpnjpn.pac",
+      "destination": "radio/n03b/n03bRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n03b/n03bRjpnjpn.tbl",
+      "destination": "radio/n03b/n03bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n03b/ordermap.bin",
+      "destination": "radio/n03b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n04a/livemap.bin",
+      "destination": "radio/n04a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n04a/n04aRjpneng.pac",
+      "destination": "radio/n04a/n04aRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n04a/n04aRjpneng.tbl",
+      "destination": "radio/n04a/n04aRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n04a/n04aRjpnjpn.pac",
+      "destination": "radio/n04a/n04aRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n04a/n04aRjpnjpn.tbl",
+      "destination": "radio/n04a/n04aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n04a/ordermap.bin",
+      "destination": "radio/n04a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n04b/livemap.bin",
+      "destination": "radio/n04b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n04b/n04bRjpneng.pac",
+      "destination": "radio/n04b/n04bRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n04b/n04bRjpneng.tbl",
+      "destination": "radio/n04b/n04bRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n04b/n04bRjpnjpn.pac",
+      "destination": "radio/n04b/n04bRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n04b/n04bRjpnjpn.tbl",
+      "destination": "radio/n04b/n04bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n04b/ordermap.bin",
+      "destination": "radio/n04b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n05a/livemap.bin",
+      "destination": "radio/n05a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n05a/n05aRjpneng.pac",
+      "destination": "radio/n05a/n05aRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n05a/n05aRjpneng.tbl",
+      "destination": "radio/n05a/n05aRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n05a/n05aRjpnjpn.pac",
+      "destination": "radio/n05a/n05aRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n05a/n05aRjpnjpn.tbl",
+      "destination": "radio/n05a/n05aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n05a/ordermap.bin",
+      "destination": "radio/n05a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n05b/livemap.bin",
+      "destination": "radio/n05b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n05b/n05bRjpneng.pac",
+      "destination": "radio/n05b/n05bRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n05b/n05bRjpneng.tbl",
+      "destination": "radio/n05b/n05bRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n05b/n05bRjpnjpn.pac",
+      "destination": "radio/n05b/n05bRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n05b/n05bRjpnjpn.tbl",
+      "destination": "radio/n05b/n05bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n05b/ordermap.bin",
+      "destination": "radio/n05b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n05c/livemap.bin",
+      "destination": "radio/n05c/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n05c/n05cRjpneng.pac",
+      "destination": "radio/n05c/n05cRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n05c/n05cRjpneng.tbl",
+      "destination": "radio/n05c/n05cRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n05c/n05cRjpnjpn.pac",
+      "destination": "radio/n05c/n05cRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n05c/n05cRjpnjpn.tbl",
+      "destination": "radio/n05c/n05cRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n05c/ordermap.bin",
+      "destination": "radio/n05c/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n05d/livemap.bin",
+      "destination": "radio/n05d/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n05d/n05dRjpneng.pac",
+      "destination": "radio/n05d/n05dRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n05d/n05dRjpneng.tbl",
+      "destination": "radio/n05d/n05dRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n05d/n05dRjpnjpn.pac",
+      "destination": "radio/n05d/n05dRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n05d/n05dRjpnjpn.tbl",
+      "destination": "radio/n05d/n05dRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n05d/ordermap.bin",
+      "destination": "radio/n05d/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n06a/livemap.bin",
+      "destination": "radio/n06a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n06a/n06aRjpneng.pac",
+      "destination": "radio/n06a/n06aRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n06a/n06aRjpneng.tbl",
+      "destination": "radio/n06a/n06aRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n06a/n06aRjpnjpn.pac",
+      "destination": "radio/n06a/n06aRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n06a/n06aRjpnjpn.tbl",
+      "destination": "radio/n06a/n06aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n06a/ordermap.bin",
+      "destination": "radio/n06a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n06b/livemap.bin",
+      "destination": "radio/n06b/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n06b/n06bRjpneng.pac",
+      "destination": "radio/n06b/n06bRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n06b/n06bRjpneng.tbl",
+      "destination": "radio/n06b/n06bRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n06b/n06bRjpnjpn.pac",
+      "destination": "radio/n06b/n06bRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n06b/n06bRjpnjpn.tbl",
+      "destination": "radio/n06b/n06bRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n06b/ordermap.bin",
+      "destination": "radio/n06b/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n06c/livemap.bin",
+      "destination": "radio/n06c/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n06c/n06cRjpneng.pac",
+      "destination": "radio/n06c/n06cRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n06c/n06cRjpneng.tbl",
+      "destination": "radio/n06c/n06cRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n06c/n06cRjpnjpn.pac",
+      "destination": "radio/n06c/n06cRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n06c/n06cRjpnjpn.tbl",
+      "destination": "radio/n06c/n06cRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n06c/ordermap.bin",
+      "destination": "radio/n06c/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/n06d/livemap.bin",
+      "destination": "radio/n06d/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/n06d/n06dRjpneng.pac",
+      "destination": "radio/n06d/n06dRjpneng.pac",
+      "size": 105596,
+      "sha256": "047aaa8b5fc9814833a9e9978d7539997107d406a7868702c2db92fdcaee8128"
+    },
+    {
+      "source": "makepack/radio/n06d/n06dRjpneng.tbl",
+      "destination": "radio/n06d/n06dRjpneng.tbl",
+      "size": 20,
+      "sha256": "3ab68e7d1fdf0349299b7023587708595d0516d40a8317cf5d6f2e20c431be78"
+    },
+    {
+      "source": "makepack/radio/n06d/n06dRjpnjpn.pac",
+      "destination": "radio/n06d/n06dRjpnjpn.pac",
+      "size": 172300,
+      "sha256": "4482edefbe844e3aa43df8b8f7e8099f8e43e894f4930ba2be8e41eb2c46acd0"
+    },
+    {
+      "source": "makepack/radio/n06d/n06dRjpnjpn.tbl",
+      "destination": "radio/n06d/n06dRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "1f1646dd57defb9ed41d2d9c19dea9b824fadffc5c594d9f21c8040cc3c00022"
+    },
+    {
+      "source": "makepack/radio/n06d/ordermap.bin",
+      "destination": "radio/n06d/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/ot01/livemap.bin",
+      "destination": "radio/ot01/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/ot01/ordermap.bin",
+      "destination": "radio/ot01/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/ot01/ot01Rjpneng.pac",
+      "destination": "radio/ot01/ot01Rjpneng.pac",
+      "size": 1766316,
+      "sha256": "af529abb4f9bab9d590af84c27b23615479727e19e147197f0c46d6529142cca"
+    },
+    {
+      "source": "makepack/radio/ot01/ot01Rjpneng.tbl",
+      "destination": "radio/ot01/ot01Rjpneng.tbl",
+      "size": 20,
+      "sha256": "81271b7311cbb0f900756bd14a6eff180e2b2d72dee007c74762e69d3aa14067"
+    },
+    {
+      "source": "makepack/radio/ot01/ot01Rjpnjpn.pac",
+      "destination": "radio/ot01/ot01Rjpnjpn.pac",
+      "size": 2050140,
+      "sha256": "5e24e6e7570e2c80337efef3fc6c62264f2d890aa1ec2e8e24f5dc8ffb5cf677"
+    },
+    {
+      "source": "makepack/radio/ot01/ot01Rjpnjpn.tbl",
+      "destination": "radio/ot01/ot01Rjpnjpn.tbl",
+      "size": 20,
+      "sha256": "139244f97f917db5145d3e9a480346951964560e7baa57d2105cbd81f1846763"
+    },
+    {
+      "source": "makepack/radio/ss03/livemap.bin",
+      "destination": "radio/ss03/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/ss03/ordermap.bin",
+      "destination": "radio/ss03/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/ss03/ss03Rjpneng.pac",
+      "destination": "radio/ss03/ss03Rjpneng.pac",
+      "size": 95468,
+      "sha256": "4a9374d9b0311c4484615bb90476a0f753f5fd1f016ea2129c852f42a990a4cf"
+    },
+    {
+      "source": "makepack/radio/ss03/ss03Rjpneng.tbl",
+      "destination": "radio/ss03/ss03Rjpneng.tbl",
+      "size": 20,
+      "sha256": "21b0cd61e1f1b9a4ce24bc0dd6bd66b078f7a1131bff85f7e2cc818c00c3b6b7"
+    },
+    {
+      "source": "makepack/radio/ss03/ss03Rjpnjpn.pac",
+      "destination": "radio/ss03/ss03Rjpnjpn.pac",
+      "size": 139100,
+      "sha256": "a7dd5d68f8a1166a2ae20fa8fd84a043d6abe3a104fa0b8fd5f2f1d2c54968ec"
+    },
+    {
+      "source": "makepack/radio/ss03/ss03Rjpnjpn.tbl",
+      "destination": "radio/ss03/ss03Rjpnjpn.tbl",
+      "size": 20,
+      "sha256": "e49986abfffcace8e34072711b81a2632cc268ecd47c41d385ee9b6709bc9c6d"
+    },
+    {
+      "source": "makepack/radio/ss04/livemap.bin",
+      "destination": "radio/ss04/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/ss04/ordermap.bin",
+      "destination": "radio/ss04/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/ss04/ss04Rjpneng.pac",
+      "destination": "radio/ss04/ss04Rjpneng.pac",
+      "size": 84524,
+      "sha256": "7252dacba14a275cf896da89d4ac20a4e63decf7998e143081259350ff98ed62"
+    },
+    {
+      "source": "makepack/radio/ss04/ss04Rjpneng.tbl",
+      "destination": "radio/ss04/ss04Rjpneng.tbl",
+      "size": 20,
+      "sha256": "c90145678a19b3184938f30039a74591e785502b469602811d37b119be498b79"
+    },
+    {
+      "source": "makepack/radio/ss04/ss04Rjpnjpn.pac",
+      "destination": "radio/ss04/ss04Rjpnjpn.pac",
+      "size": 91196,
+      "sha256": "8605528a5427df449deb468162dfea0cb553ba699f7be28cce1c6d7d28dca479"
+    },
+    {
+      "source": "makepack/radio/ss04/ss04Rjpnjpn.tbl",
+      "destination": "radio/ss04/ss04Rjpnjpn.tbl",
+      "size": 20,
+      "sha256": "140c5c2db7ff83d49b1437375821ad7f0e4e47f58e7c40b2ca0d48ea6942cefe"
+    },
+    {
+      "source": "makepack/radio/t01a/livemap.bin",
+      "destination": "radio/t01a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t01a/ordermap.bin",
+      "destination": "radio/t01a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t01a/t01aRjpneng.pac",
+      "destination": "radio/t01a/t01aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t01a/t01aRjpneng.tbl",
+      "destination": "radio/t01a/t01aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t01a/t01aRjpnjpn.pac",
+      "destination": "radio/t01a/t01aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t01a/t01aRjpnjpn.tbl",
+      "destination": "radio/t01a/t01aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t02a/livemap.bin",
+      "destination": "radio/t02a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t02a/ordermap.bin",
+      "destination": "radio/t02a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t02a/t02aRjpneng.pac",
+      "destination": "radio/t02a/t02aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t02a/t02aRjpneng.tbl",
+      "destination": "radio/t02a/t02aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t02a/t02aRjpnjpn.pac",
+      "destination": "radio/t02a/t02aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t02a/t02aRjpnjpn.tbl",
+      "destination": "radio/t02a/t02aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t03a/livemap.bin",
+      "destination": "radio/t03a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t03a/ordermap.bin",
+      "destination": "radio/t03a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t03a/t03aRjpneng.pac",
+      "destination": "radio/t03a/t03aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t03a/t03aRjpneng.tbl",
+      "destination": "radio/t03a/t03aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t03a/t03aRjpnjpn.pac",
+      "destination": "radio/t03a/t03aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t03a/t03aRjpnjpn.tbl",
+      "destination": "radio/t03a/t03aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t04a/livemap.bin",
+      "destination": "radio/t04a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t04a/ordermap.bin",
+      "destination": "radio/t04a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t04a/t04aRjpneng.pac",
+      "destination": "radio/t04a/t04aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t04a/t04aRjpneng.tbl",
+      "destination": "radio/t04a/t04aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t04a/t04aRjpnjpn.pac",
+      "destination": "radio/t04a/t04aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t04a/t04aRjpnjpn.tbl",
+      "destination": "radio/t04a/t04aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t05a/livemap.bin",
+      "destination": "radio/t05a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t05a/ordermap.bin",
+      "destination": "radio/t05a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t05a/t05aRjpneng.pac",
+      "destination": "radio/t05a/t05aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t05a/t05aRjpneng.tbl",
+      "destination": "radio/t05a/t05aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t05a/t05aRjpnjpn.pac",
+      "destination": "radio/t05a/t05aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t05a/t05aRjpnjpn.tbl",
+      "destination": "radio/t05a/t05aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t06a/livemap.bin",
+      "destination": "radio/t06a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t06a/ordermap.bin",
+      "destination": "radio/t06a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t06a/t06aRjpneng.pac",
+      "destination": "radio/t06a/t06aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t06a/t06aRjpneng.tbl",
+      "destination": "radio/t06a/t06aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t06a/t06aRjpnjpn.pac",
+      "destination": "radio/t06a/t06aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t06a/t06aRjpnjpn.tbl",
+      "destination": "radio/t06a/t06aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t07a/livemap.bin",
+      "destination": "radio/t07a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t07a/ordermap.bin",
+      "destination": "radio/t07a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t07a/t07aRjpneng.pac",
+      "destination": "radio/t07a/t07aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t07a/t07aRjpneng.tbl",
+      "destination": "radio/t07a/t07aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t07a/t07aRjpnjpn.pac",
+      "destination": "radio/t07a/t07aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t07a/t07aRjpnjpn.tbl",
+      "destination": "radio/t07a/t07aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t08a/livemap.bin",
+      "destination": "radio/t08a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t08a/ordermap.bin",
+      "destination": "radio/t08a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t08a/t08aRjpneng.pac",
+      "destination": "radio/t08a/t08aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t08a/t08aRjpneng.tbl",
+      "destination": "radio/t08a/t08aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t08a/t08aRjpnjpn.pac",
+      "destination": "radio/t08a/t08aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t08a/t08aRjpnjpn.tbl",
+      "destination": "radio/t08a/t08aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t09a/livemap.bin",
+      "destination": "radio/t09a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t09a/ordermap.bin",
+      "destination": "radio/t09a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t09a/t09aRjpneng.pac",
+      "destination": "radio/t09a/t09aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t09a/t09aRjpneng.tbl",
+      "destination": "radio/t09a/t09aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t09a/t09aRjpnjpn.pac",
+      "destination": "radio/t09a/t09aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t09a/t09aRjpnjpn.tbl",
+      "destination": "radio/t09a/t09aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t10a/livemap.bin",
+      "destination": "radio/t10a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t10a/ordermap.bin",
+      "destination": "radio/t10a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t10a/t10aRjpneng.pac",
+      "destination": "radio/t10a/t10aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t10a/t10aRjpneng.tbl",
+      "destination": "radio/t10a/t10aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t10a/t10aRjpnjpn.pac",
+      "destination": "radio/t10a/t10aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t10a/t10aRjpnjpn.tbl",
+      "destination": "radio/t10a/t10aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t11a/livemap.bin",
+      "destination": "radio/t11a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t11a/ordermap.bin",
+      "destination": "radio/t11a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t11a/t11aRjpneng.pac",
+      "destination": "radio/t11a/t11aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t11a/t11aRjpneng.tbl",
+      "destination": "radio/t11a/t11aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t11a/t11aRjpnjpn.pac",
+      "destination": "radio/t11a/t11aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t11a/t11aRjpnjpn.tbl",
+      "destination": "radio/t11a/t11aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t12a/livemap.bin",
+      "destination": "radio/t12a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t12a/ordermap.bin",
+      "destination": "radio/t12a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t12a/t12aRjpneng.pac",
+      "destination": "radio/t12a/t12aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t12a/t12aRjpneng.tbl",
+      "destination": "radio/t12a/t12aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t12a/t12aRjpnjpn.pac",
+      "destination": "radio/t12a/t12aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t12a/t12aRjpnjpn.tbl",
+      "destination": "radio/t12a/t12aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t13a/livemap.bin",
+      "destination": "radio/t13a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t13a/ordermap.bin",
+      "destination": "radio/t13a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t13a/t13aRjpneng.pac",
+      "destination": "radio/t13a/t13aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t13a/t13aRjpneng.tbl",
+      "destination": "radio/t13a/t13aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t13a/t13aRjpnjpn.pac",
+      "destination": "radio/t13a/t13aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t13a/t13aRjpnjpn.tbl",
+      "destination": "radio/t13a/t13aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t14a/livemap.bin",
+      "destination": "radio/t14a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t14a/ordermap.bin",
+      "destination": "radio/t14a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t14a/t14aRjpneng.pac",
+      "destination": "radio/t14a/t14aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t14a/t14aRjpneng.tbl",
+      "destination": "radio/t14a/t14aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t14a/t14aRjpnjpn.pac",
+      "destination": "radio/t14a/t14aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t14a/t14aRjpnjpn.tbl",
+      "destination": "radio/t14a/t14aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    },
+    {
+      "source": "makepack/radio/t15a/livemap.bin",
+      "destination": "radio/t15a/livemap.bin",
+      "size": 9898,
+      "sha256": "b2c97c90c5cee58f52ad15cc7d908752253568fa413cdf1e18c6f9197500d44e"
+    },
+    {
+      "source": "makepack/radio/t15a/ordermap.bin",
+      "destination": "radio/t15a/ordermap.bin",
+      "size": 712,
+      "sha256": "c68cbf5aad35b600c4efc94902489e80966458f6697cb3f7336e4b4984c202f1"
+    },
+    {
+      "source": "makepack/radio/t15a/t15aRjpneng.pac",
+      "destination": "radio/t15a/t15aRjpneng.pac",
+      "size": 130044,
+      "sha256": "7f7c76d75d670b14d618f82882fa5bd24cb4ab5eb623ad94ee7d68421352f05b"
+    },
+    {
+      "source": "makepack/radio/t15a/t15aRjpneng.tbl",
+      "destination": "radio/t15a/t15aRjpneng.tbl",
+      "size": 20,
+      "sha256": "fe65380e329edadd32c54d7de65a41a5d070c7c2b200bb10e099a21d1639a46d"
+    },
+    {
+      "source": "makepack/radio/t15a/t15aRjpnjpn.pac",
+      "destination": "radio/t15a/t15aRjpnjpn.pac",
+      "size": 287020,
+      "sha256": "847e78a2fcce5d2d7276b12844b9eaf8d17d74f8f25a323d30f35387c57655c3"
+    },
+    {
+      "source": "makepack/radio/t15a/t15aRjpnjpn.tbl",
+      "destination": "radio/t15a/t15aRjpnjpn.tbl",
+      "size": 20,
+      "sha256": "9d6c1200eab32e42020f88dd8dc3c7e0b0095e9261ad55021c73b4ebce585886"
+    }
+  ]
+}

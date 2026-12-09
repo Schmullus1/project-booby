@@ -1,0 +1,1935 @@
+{
+  "version": 1,
+  "mappings": [
+    {
+      "source": "makepack/radio/m01a/m01aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/117/#5"
+    },
+    {
+      "source": "makepack/radio/m01a/m01aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/117/#6"
+    },
+    {
+      "source": "makepack/radio/m01a/m01aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/117/#7"
+    },
+    {
+      "source": "makepack/radio/m01a/m01aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/117/#8"
+    },
+    {
+      "source": "makepack/radio/m01a/livemap.bin",
+      "destination": "BIN/DATA.PAC/117/#17"
+    },
+    {
+      "source": "makepack/radio/m01a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/117/#18"
+    },
+    {
+      "source": "makepack/radio/m02a/m02aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/118/#5"
+    },
+    {
+      "source": "makepack/radio/m02a/m02aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/118/#6"
+    },
+    {
+      "source": "makepack/radio/m02a/m02aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/118/#7"
+    },
+    {
+      "source": "makepack/radio/m02a/m02aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/118/#8"
+    },
+    {
+      "source": "makepack/radio/m02a/livemap.bin",
+      "destination": "BIN/DATA.PAC/118/#17"
+    },
+    {
+      "source": "makepack/radio/m02a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/118/#18"
+    },
+    {
+      "source": "makepack/radio/m03a/m03aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/119/#5"
+    },
+    {
+      "source": "makepack/radio/m03a/m03aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/119/#6"
+    },
+    {
+      "source": "makepack/radio/m03a/m03aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/119/#7"
+    },
+    {
+      "source": "makepack/radio/m03a/m03aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/119/#8"
+    },
+    {
+      "source": "makepack/radio/m03a/livemap.bin",
+      "destination": "BIN/DATA.PAC/119/#17"
+    },
+    {
+      "source": "makepack/radio/m03a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/119/#18"
+    },
+    {
+      "source": "makepack/radio/m04a/m04aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/120/#5"
+    },
+    {
+      "source": "makepack/radio/m04a/m04aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/120/#6"
+    },
+    {
+      "source": "makepack/radio/m04a/m04aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/120/#7"
+    },
+    {
+      "source": "makepack/radio/m04a/m04aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/120/#8"
+    },
+    {
+      "source": "makepack/radio/m04a/livemap.bin",
+      "destination": "BIN/DATA.PAC/120/#17"
+    },
+    {
+      "source": "makepack/radio/m04a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/120/#18"
+    },
+    {
+      "source": "makepack/radio/m05a/m05aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/121/#5"
+    },
+    {
+      "source": "makepack/radio/m05a/m05aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/121/#6"
+    },
+    {
+      "source": "makepack/radio/m05a/m05aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/121/#7"
+    },
+    {
+      "source": "makepack/radio/m05a/m05aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/121/#8"
+    },
+    {
+      "source": "makepack/radio/m05a/livemap.bin",
+      "destination": "BIN/DATA.PAC/121/#17"
+    },
+    {
+      "source": "makepack/radio/m05a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/121/#18"
+    },
+    {
+      "source": "makepack/radio/m06a/m06aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/122/#5"
+    },
+    {
+      "source": "makepack/radio/m06a/m06aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/122/#6"
+    },
+    {
+      "source": "makepack/radio/m06a/m06aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/122/#7"
+    },
+    {
+      "source": "makepack/radio/m06a/m06aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/122/#8"
+    },
+    {
+      "source": "makepack/radio/m06a/livemap.bin",
+      "destination": "BIN/DATA.PAC/122/#17"
+    },
+    {
+      "source": "makepack/radio/m06a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/122/#18"
+    },
+    {
+      "source": "makepack/radio/m07a/m07aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/123/#5"
+    },
+    {
+      "source": "makepack/radio/m07a/m07aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/123/#6"
+    },
+    {
+      "source": "makepack/radio/m07a/m07aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/123/#7"
+    },
+    {
+      "source": "makepack/radio/m07a/m07aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/123/#8"
+    },
+    {
+      "source": "makepack/radio/m07a/livemap.bin",
+      "destination": "BIN/DATA.PAC/123/#17"
+    },
+    {
+      "source": "makepack/radio/m07a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/123/#18"
+    },
+    {
+      "source": "makepack/radio/m08a/m08aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/124/#5"
+    },
+    {
+      "source": "makepack/radio/m08a/m08aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/124/#6"
+    },
+    {
+      "source": "makepack/radio/m08a/m08aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/124/#7"
+    },
+    {
+      "source": "makepack/radio/m08a/m08aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/124/#8"
+    },
+    {
+      "source": "makepack/radio/m08a/livemap.bin",
+      "destination": "BIN/DATA.PAC/124/#17"
+    },
+    {
+      "source": "makepack/radio/m08a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/124/#18"
+    },
+    {
+      "source": "makepack/radio/m09a/m09aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/125/#5"
+    },
+    {
+      "source": "makepack/radio/m09a/m09aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/125/#6"
+    },
+    {
+      "source": "makepack/radio/m09a/m09aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/125/#7"
+    },
+    {
+      "source": "makepack/radio/m09a/m09aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/125/#8"
+    },
+    {
+      "source": "makepack/radio/m09a/livemap.bin",
+      "destination": "BIN/DATA.PAC/125/#17"
+    },
+    {
+      "source": "makepack/radio/m09a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/125/#18"
+    },
+    {
+      "source": "makepack/radio/b09b/b09bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/126/#5"
+    },
+    {
+      "source": "makepack/radio/b09b/b09bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/126/#6"
+    },
+    {
+      "source": "makepack/radio/b09b/b09bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/126/#7"
+    },
+    {
+      "source": "makepack/radio/b09b/b09bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/126/#8"
+    },
+    {
+      "source": "makepack/radio/b09b/livemap.bin",
+      "destination": "BIN/DATA.PAC/126/#17"
+    },
+    {
+      "source": "makepack/radio/b09b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/126/#18"
+    },
+    {
+      "source": "makepack/radio/m10a/m10aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/127/#5"
+    },
+    {
+      "source": "makepack/radio/m10a/m10aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/127/#6"
+    },
+    {
+      "source": "makepack/radio/m10a/m10aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/127/#7"
+    },
+    {
+      "source": "makepack/radio/m10a/m10aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/127/#8"
+    },
+    {
+      "source": "makepack/radio/m10a/livemap.bin",
+      "destination": "BIN/DATA.PAC/127/#17"
+    },
+    {
+      "source": "makepack/radio/m10a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/127/#18"
+    },
+    {
+      "source": "makepack/radio/m11a/m11aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/128/#5"
+    },
+    {
+      "source": "makepack/radio/m11a/m11aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/128/#6"
+    },
+    {
+      "source": "makepack/radio/m11a/m11aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/128/#7"
+    },
+    {
+      "source": "makepack/radio/m11a/m11aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/128/#8"
+    },
+    {
+      "source": "makepack/radio/m11a/livemap.bin",
+      "destination": "BIN/DATA.PAC/128/#17"
+    },
+    {
+      "source": "makepack/radio/m11a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/128/#18"
+    },
+    {
+      "source": "makepack/radio/m11b/m11bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/129/#5"
+    },
+    {
+      "source": "makepack/radio/m11b/m11bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/129/#6"
+    },
+    {
+      "source": "makepack/radio/m11b/m11bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/129/#7"
+    },
+    {
+      "source": "makepack/radio/m11b/m11bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/129/#8"
+    },
+    {
+      "source": "makepack/radio/m11b/livemap.bin",
+      "destination": "BIN/DATA.PAC/129/#17"
+    },
+    {
+      "source": "makepack/radio/m11b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/129/#18"
+    },
+    {
+      "source": "makepack/radio/m12a/m12aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/130/#5"
+    },
+    {
+      "source": "makepack/radio/m12a/m12aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/130/#6"
+    },
+    {
+      "source": "makepack/radio/m12a/m12aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/130/#7"
+    },
+    {
+      "source": "makepack/radio/m12a/m12aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/130/#8"
+    },
+    {
+      "source": "makepack/radio/m12a/livemap.bin",
+      "destination": "BIN/DATA.PAC/130/#17"
+    },
+    {
+      "source": "makepack/radio/m12a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/130/#18"
+    },
+    {
+      "source": "makepack/radio/m12b/m12bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/131/#5"
+    },
+    {
+      "source": "makepack/radio/m12b/m12bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/131/#6"
+    },
+    {
+      "source": "makepack/radio/m12b/m12bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/131/#7"
+    },
+    {
+      "source": "makepack/radio/m12b/m12bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/131/#8"
+    },
+    {
+      "source": "makepack/radio/m12b/livemap.bin",
+      "destination": "BIN/DATA.PAC/131/#17"
+    },
+    {
+      "source": "makepack/radio/m12b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/131/#18"
+    },
+    {
+      "source": "makepack/radio/m13a/m13aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/132/#5"
+    },
+    {
+      "source": "makepack/radio/m13a/m13aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/132/#6"
+    },
+    {
+      "source": "makepack/radio/m13a/m13aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/132/#7"
+    },
+    {
+      "source": "makepack/radio/m13a/m13aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/132/#8"
+    },
+    {
+      "source": "makepack/radio/m13a/livemap.bin",
+      "destination": "BIN/DATA.PAC/132/#17"
+    },
+    {
+      "source": "makepack/radio/m13a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/132/#18"
+    },
+    {
+      "source": "makepack/radio/m14a/m14aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/134/#5"
+    },
+    {
+      "source": "makepack/radio/m14a/m14aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/134/#6"
+    },
+    {
+      "source": "makepack/radio/m14a/m14aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/134/#7"
+    },
+    {
+      "source": "makepack/radio/m14a/m14aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/134/#8"
+    },
+    {
+      "source": "makepack/radio/m14a/livemap.bin",
+      "destination": "BIN/DATA.PAC/134/#17"
+    },
+    {
+      "source": "makepack/radio/m14a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/134/#18"
+    },
+    {
+      "source": "makepack/radio/m15a/m15aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/135/#5"
+    },
+    {
+      "source": "makepack/radio/m15a/m15aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/135/#6"
+    },
+    {
+      "source": "makepack/radio/m15a/m15aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/135/#7"
+    },
+    {
+      "source": "makepack/radio/m15a/m15aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/135/#8"
+    },
+    {
+      "source": "makepack/radio/m15a/livemap.bin",
+      "destination": "BIN/DATA.PAC/135/#17"
+    },
+    {
+      "source": "makepack/radio/m15a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/135/#18"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/136/#5"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/136/#6"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/136/#7"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/136/#8"
+    },
+    {
+      "source": "makepack/radio/m16a/livemap.bin",
+      "destination": "BIN/DATA.PAC/136/#17"
+    },
+    {
+      "source": "makepack/radio/m16a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/136/#18"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/137/#5"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/137/#6"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/137/#7"
+    },
+    {
+      "source": "makepack/radio/m16a/m16aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/137/#8"
+    },
+    {
+      "source": "makepack/radio/m16a/livemap.bin",
+      "destination": "BIN/DATA.PAC/137/#17"
+    },
+    {
+      "source": "makepack/radio/m16a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/137/#18"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/138/#5"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/138/#6"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/138/#7"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/138/#8"
+    },
+    {
+      "source": "makepack/radio/m16b/livemap.bin",
+      "destination": "BIN/DATA.PAC/138/#17"
+    },
+    {
+      "source": "makepack/radio/m16b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/138/#18"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/139/#5"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/139/#6"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/139/#7"
+    },
+    {
+      "source": "makepack/radio/m16b/m16bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/139/#8"
+    },
+    {
+      "source": "makepack/radio/m16b/livemap.bin",
+      "destination": "BIN/DATA.PAC/139/#17"
+    },
+    {
+      "source": "makepack/radio/m16b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/139/#18"
+    },
+    {
+      "source": "makepack/radio/m17a/m17aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/142/#5"
+    },
+    {
+      "source": "makepack/radio/m17a/m17aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/142/#6"
+    },
+    {
+      "source": "makepack/radio/m17a/m17aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/142/#7"
+    },
+    {
+      "source": "makepack/radio/m17a/m17aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/142/#8"
+    },
+    {
+      "source": "makepack/radio/m17a/livemap.bin",
+      "destination": "BIN/DATA.PAC/142/#17"
+    },
+    {
+      "source": "makepack/radio/m17a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/142/#18"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/143/#5"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/143/#6"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/143/#7"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/143/#8"
+    },
+    {
+      "source": "makepack/radio/m18a/livemap.bin",
+      "destination": "BIN/DATA.PAC/143/#17"
+    },
+    {
+      "source": "makepack/radio/m18a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/143/#18"
+    },
+    {
+      "source": "makepack/radio/m18b/m18bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/144/#5"
+    },
+    {
+      "source": "makepack/radio/m18b/m18bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/144/#6"
+    },
+    {
+      "source": "makepack/radio/m18b/m18bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/144/#7"
+    },
+    {
+      "source": "makepack/radio/m18b/m18bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/144/#8"
+    },
+    {
+      "source": "makepack/radio/m18b/livemap.bin",
+      "destination": "BIN/DATA.PAC/144/#17"
+    },
+    {
+      "source": "makepack/radio/m18b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/144/#18"
+    },
+    {
+      "source": "makepack/radio/m19a/m19aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/146/#5"
+    },
+    {
+      "source": "makepack/radio/m19a/m19aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/146/#6"
+    },
+    {
+      "source": "makepack/radio/m19a/m19aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/146/#7"
+    },
+    {
+      "source": "makepack/radio/m19a/m19aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/146/#8"
+    },
+    {
+      "source": "makepack/radio/m19a/livemap.bin",
+      "destination": "BIN/DATA.PAC/146/#17"
+    },
+    {
+      "source": "makepack/radio/m19a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/146/#18"
+    },
+    {
+      "source": "makepack/radio/m20a/m20aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/147/#5"
+    },
+    {
+      "source": "makepack/radio/m20a/m20aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/147/#6"
+    },
+    {
+      "source": "makepack/radio/m20a/m20aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/147/#7"
+    },
+    {
+      "source": "makepack/radio/m20a/m20aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/147/#8"
+    },
+    {
+      "source": "makepack/radio/m20a/livemap.bin",
+      "destination": "BIN/DATA.PAC/147/#17"
+    },
+    {
+      "source": "makepack/radio/m20a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/147/#18"
+    },
+    {
+      "source": "makepack/radio/i20b/i20bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/148/#5"
+    },
+    {
+      "source": "makepack/radio/i20b/i20bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/148/#6"
+    },
+    {
+      "source": "makepack/radio/i20b/i20bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/148/#7"
+    },
+    {
+      "source": "makepack/radio/i20b/i20bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/148/#8"
+    },
+    {
+      "source": "makepack/radio/i20b/livemap.bin",
+      "destination": "BIN/DATA.PAC/148/#17"
+    },
+    {
+      "source": "makepack/radio/i20b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/148/#18"
+    },
+    {
+      "source": "makepack/radio/b20c/b20cRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/149/#5"
+    },
+    {
+      "source": "makepack/radio/b20c/b20cRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/149/#6"
+    },
+    {
+      "source": "makepack/radio/b20c/b20cRjpneng.pac",
+      "destination": "BIN/DATA.PAC/149/#7"
+    },
+    {
+      "source": "makepack/radio/b20c/b20cRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/149/#8"
+    },
+    {
+      "source": "makepack/radio/b20c/livemap.bin",
+      "destination": "BIN/DATA.PAC/149/#17"
+    },
+    {
+      "source": "makepack/radio/b20c/ordermap.bin",
+      "destination": "BIN/DATA.PAC/149/#18"
+    },
+    {
+      "source": "makepack/radio/m21a/m21aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/150/#5"
+    },
+    {
+      "source": "makepack/radio/m21a/m21aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/150/#6"
+    },
+    {
+      "source": "makepack/radio/m21a/m21aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/150/#7"
+    },
+    {
+      "source": "makepack/radio/m21a/m21aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/150/#8"
+    },
+    {
+      "source": "makepack/radio/m21a/livemap.bin",
+      "destination": "BIN/DATA.PAC/150/#17"
+    },
+    {
+      "source": "makepack/radio/m21a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/150/#18"
+    },
+    {
+      "source": "makepack/radio/b21b/b21bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/151/#5"
+    },
+    {
+      "source": "makepack/radio/b21b/b21bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/151/#6"
+    },
+    {
+      "source": "makepack/radio/b21b/b21bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/151/#7"
+    },
+    {
+      "source": "makepack/radio/b21b/b21bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/151/#8"
+    },
+    {
+      "source": "makepack/radio/b21b/livemap.bin",
+      "destination": "BIN/DATA.PAC/151/#17"
+    },
+    {
+      "source": "makepack/radio/b21b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/151/#18"
+    },
+    {
+      "source": "makepack/radio/m22a/m22aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/152/#5"
+    },
+    {
+      "source": "makepack/radio/m22a/m22aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/152/#6"
+    },
+    {
+      "source": "makepack/radio/m22a/m22aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/152/#7"
+    },
+    {
+      "source": "makepack/radio/m22a/m22aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/152/#8"
+    },
+    {
+      "source": "makepack/radio/m22a/livemap.bin",
+      "destination": "BIN/DATA.PAC/152/#17"
+    },
+    {
+      "source": "makepack/radio/m22a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/152/#18"
+    },
+    {
+      "source": "makepack/radio/m23a/m23aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/153/#5"
+    },
+    {
+      "source": "makepack/radio/m23a/m23aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/153/#6"
+    },
+    {
+      "source": "makepack/radio/m23a/m23aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/153/#7"
+    },
+    {
+      "source": "makepack/radio/m23a/m23aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/153/#8"
+    },
+    {
+      "source": "makepack/radio/m23a/livemap.bin",
+      "destination": "BIN/DATA.PAC/153/#17"
+    },
+    {
+      "source": "makepack/radio/m23a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/153/#18"
+    },
+    {
+      "source": "makepack/radio/m24a/m24aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/154/#5"
+    },
+    {
+      "source": "makepack/radio/m24a/m24aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/154/#6"
+    },
+    {
+      "source": "makepack/radio/m24a/m24aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/154/#7"
+    },
+    {
+      "source": "makepack/radio/m24a/m24aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/154/#8"
+    },
+    {
+      "source": "makepack/radio/m24a/livemap.bin",
+      "destination": "BIN/DATA.PAC/154/#17"
+    },
+    {
+      "source": "makepack/radio/m24a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/154/#18"
+    },
+    {
+      "source": "makepack/radio/m25a/m25aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/155/#5"
+    },
+    {
+      "source": "makepack/radio/m25a/m25aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/155/#6"
+    },
+    {
+      "source": "makepack/radio/m25a/m25aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/155/#7"
+    },
+    {
+      "source": "makepack/radio/m25a/m25aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/155/#8"
+    },
+    {
+      "source": "makepack/radio/m25a/livemap.bin",
+      "destination": "BIN/DATA.PAC/155/#17"
+    },
+    {
+      "source": "makepack/radio/m25a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/155/#18"
+    },
+    {
+      "source": "makepack/radio/m26a/m26aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/156/#5"
+    },
+    {
+      "source": "makepack/radio/m26a/m26aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/156/#6"
+    },
+    {
+      "source": "makepack/radio/m26a/m26aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/156/#7"
+    },
+    {
+      "source": "makepack/radio/m26a/m26aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/156/#8"
+    },
+    {
+      "source": "makepack/radio/m26a/livemap.bin",
+      "destination": "BIN/DATA.PAC/156/#17"
+    },
+    {
+      "source": "makepack/radio/m26a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/156/#18"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/158/#5"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/158/#6"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/158/#7"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/158/#8"
+    },
+    {
+      "source": "makepack/radio/m27a/livemap.bin",
+      "destination": "BIN/DATA.PAC/158/#17"
+    },
+    {
+      "source": "makepack/radio/m27a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/158/#18"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/159/#5"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/159/#6"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/159/#7"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/159/#8"
+    },
+    {
+      "source": "makepack/radio/m27b/livemap.bin",
+      "destination": "BIN/DATA.PAC/159/#17"
+    },
+    {
+      "source": "makepack/radio/m27b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/159/#18"
+    },
+    {
+      "source": "makepack/radio/b27c/b27cRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/160/#5"
+    },
+    {
+      "source": "makepack/radio/b27c/b27cRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/160/#6"
+    },
+    {
+      "source": "makepack/radio/b27c/b27cRjpneng.pac",
+      "destination": "BIN/DATA.PAC/160/#7"
+    },
+    {
+      "source": "makepack/radio/b27c/b27cRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/160/#8"
+    },
+    {
+      "source": "makepack/radio/b27c/livemap.bin",
+      "destination": "BIN/DATA.PAC/160/#17"
+    },
+    {
+      "source": "makepack/radio/b27c/ordermap.bin",
+      "destination": "BIN/DATA.PAC/160/#18"
+    },
+    {
+      "source": "makepack/radio/b27d/b27dRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/161/#5"
+    },
+    {
+      "source": "makepack/radio/b27d/b27dRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/161/#6"
+    },
+    {
+      "source": "makepack/radio/b27d/b27dRjpneng.pac",
+      "destination": "BIN/DATA.PAC/161/#7"
+    },
+    {
+      "source": "makepack/radio/b27d/b27dRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/161/#8"
+    },
+    {
+      "source": "makepack/radio/b27d/livemap.bin",
+      "destination": "BIN/DATA.PAC/161/#17"
+    },
+    {
+      "source": "makepack/radio/b27d/ordermap.bin",
+      "destination": "BIN/DATA.PAC/161/#18"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/162/#5"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/162/#6"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/162/#7"
+    },
+    {
+      "source": "makepack/radio/m27a/m27aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/162/#8"
+    },
+    {
+      "source": "makepack/radio/m27a/livemap.bin",
+      "destination": "BIN/DATA.PAC/162/#17"
+    },
+    {
+      "source": "makepack/radio/m27a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/162/#18"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/165/#5"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/165/#6"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/165/#7"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/165/#8"
+    },
+    {
+      "source": "makepack/radio/k13a/livemap.bin",
+      "destination": "BIN/DATA.PAC/165/#17"
+    },
+    {
+      "source": "makepack/radio/k13a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/165/#18"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/167/#5"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/167/#6"
+    },
+    {
+      "source": "makepack/radio/k13a/k13aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/167/#7"
+    },
+    {
+      "source": "makepack/radio/k13a/livemap.bin",
+      "destination": "BIN/DATA.PAC/167/#17"
+    },
+    {
+      "source": "makepack/radio/k13a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/167/#18"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/168/#5"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/168/#6"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/168/#7"
+    },
+    {
+      "source": "makepack/radio/m18a/m18aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/168/#8"
+    },
+    {
+      "source": "makepack/radio/m18a/livemap.bin",
+      "destination": "BIN/DATA.PAC/168/#17"
+    },
+    {
+      "source": "makepack/radio/m18a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/168/#18"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/170/#5"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/170/#6"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/170/#7"
+    },
+    {
+      "source": "makepack/radio/m27b/m27bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/170/#8"
+    },
+    {
+      "source": "makepack/radio/m27b/livemap.bin",
+      "destination": "BIN/DATA.PAC/170/#17"
+    },
+    {
+      "source": "makepack/radio/m27b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/170/#18"
+    },
+    {
+      "source": "makepack/radio/n01a/n01aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/171/#5"
+    },
+    {
+      "source": "makepack/radio/n01a/n01aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/171/#6"
+    },
+    {
+      "source": "makepack/radio/n01a/n01aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/171/#7"
+    },
+    {
+      "source": "makepack/radio/n01a/n01aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/171/#8"
+    },
+    {
+      "source": "makepack/radio/n01a/livemap.bin",
+      "destination": "BIN/DATA.PAC/171/#17"
+    },
+    {
+      "source": "makepack/radio/n01a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/171/#18"
+    },
+    {
+      "source": "makepack/radio/n02a/n02aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/172/#5"
+    },
+    {
+      "source": "makepack/radio/n02a/n02aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/172/#6"
+    },
+    {
+      "source": "makepack/radio/n02a/n02aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/172/#7"
+    },
+    {
+      "source": "makepack/radio/n02a/n02aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/172/#8"
+    },
+    {
+      "source": "makepack/radio/n02a/livemap.bin",
+      "destination": "BIN/DATA.PAC/172/#17"
+    },
+    {
+      "source": "makepack/radio/n02a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/172/#18"
+    },
+    {
+      "source": "makepack/radio/n03a/n03aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/173/#5"
+    },
+    {
+      "source": "makepack/radio/n03a/n03aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/173/#6"
+    },
+    {
+      "source": "makepack/radio/n03a/n03aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/173/#7"
+    },
+    {
+      "source": "makepack/radio/n03a/n03aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/173/#8"
+    },
+    {
+      "source": "makepack/radio/n03a/livemap.bin",
+      "destination": "BIN/DATA.PAC/173/#17"
+    },
+    {
+      "source": "makepack/radio/n03a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/173/#18"
+    },
+    {
+      "source": "makepack/radio/n03b/n03bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/174/#5"
+    },
+    {
+      "source": "makepack/radio/n03b/n03bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/174/#6"
+    },
+    {
+      "source": "makepack/radio/n03b/n03bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/174/#7"
+    },
+    {
+      "source": "makepack/radio/n03b/n03bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/174/#8"
+    },
+    {
+      "source": "makepack/radio/n03b/livemap.bin",
+      "destination": "BIN/DATA.PAC/174/#17"
+    },
+    {
+      "source": "makepack/radio/n03b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/174/#18"
+    },
+    {
+      "source": "makepack/radio/n04a/n04aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/175/#5"
+    },
+    {
+      "source": "makepack/radio/n04a/n04aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/175/#6"
+    },
+    {
+      "source": "makepack/radio/n04a/n04aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/175/#7"
+    },
+    {
+      "source": "makepack/radio/n04a/n04aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/175/#8"
+    },
+    {
+      "source": "makepack/radio/n04a/livemap.bin",
+      "destination": "BIN/DATA.PAC/175/#17"
+    },
+    {
+      "source": "makepack/radio/n04a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/175/#18"
+    },
+    {
+      "source": "makepack/radio/n04b/n04bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/176/#5"
+    },
+    {
+      "source": "makepack/radio/n04b/n04bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/176/#6"
+    },
+    {
+      "source": "makepack/radio/n04b/n04bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/176/#7"
+    },
+    {
+      "source": "makepack/radio/n04b/n04bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/176/#8"
+    },
+    {
+      "source": "makepack/radio/n04b/livemap.bin",
+      "destination": "BIN/DATA.PAC/176/#17"
+    },
+    {
+      "source": "makepack/radio/n04b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/176/#18"
+    },
+    {
+      "source": "makepack/radio/c04a/c04aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/177/#5"
+    },
+    {
+      "source": "makepack/radio/c04a/c04aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/177/#6"
+    },
+    {
+      "source": "makepack/radio/c04a/c04aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/177/#7"
+    },
+    {
+      "source": "makepack/radio/c04a/c04aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/177/#8"
+    },
+    {
+      "source": "makepack/radio/c04a/livemap.bin",
+      "destination": "BIN/DATA.PAC/177/#17"
+    },
+    {
+      "source": "makepack/radio/c04a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/177/#18"
+    },
+    {
+      "source": "makepack/radio/c04b/c04bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/178/#5"
+    },
+    {
+      "source": "makepack/radio/c04b/c04bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/178/#6"
+    },
+    {
+      "source": "makepack/radio/c04b/c04bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/178/#7"
+    },
+    {
+      "source": "makepack/radio/c04b/c04bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/178/#8"
+    },
+    {
+      "source": "makepack/radio/c04b/livemap.bin",
+      "destination": "BIN/DATA.PAC/178/#17"
+    },
+    {
+      "source": "makepack/radio/c04b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/178/#18"
+    },
+    {
+      "source": "makepack/radio/n05a/n05aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/179/#5"
+    },
+    {
+      "source": "makepack/radio/n05a/n05aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/179/#6"
+    },
+    {
+      "source": "makepack/radio/n05a/n05aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/179/#7"
+    },
+    {
+      "source": "makepack/radio/n05a/n05aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/179/#8"
+    },
+    {
+      "source": "makepack/radio/n05a/livemap.bin",
+      "destination": "BIN/DATA.PAC/179/#17"
+    },
+    {
+      "source": "makepack/radio/n05a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/179/#18"
+    },
+    {
+      "source": "makepack/radio/n05b/n05bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/180/#5"
+    },
+    {
+      "source": "makepack/radio/n05b/n05bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/180/#6"
+    },
+    {
+      "source": "makepack/radio/n05b/n05bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/180/#7"
+    },
+    {
+      "source": "makepack/radio/n05b/n05bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/180/#8"
+    },
+    {
+      "source": "makepack/radio/n05b/livemap.bin",
+      "destination": "BIN/DATA.PAC/180/#17"
+    },
+    {
+      "source": "makepack/radio/n05b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/180/#18"
+    },
+    {
+      "source": "makepack/radio/n05c/n05cRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/181/#5"
+    },
+    {
+      "source": "makepack/radio/n05c/n05cRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/181/#6"
+    },
+    {
+      "source": "makepack/radio/n05c/n05cRjpneng.pac",
+      "destination": "BIN/DATA.PAC/181/#7"
+    },
+    {
+      "source": "makepack/radio/n05c/n05cRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/181/#8"
+    },
+    {
+      "source": "makepack/radio/n05c/livemap.bin",
+      "destination": "BIN/DATA.PAC/181/#17"
+    },
+    {
+      "source": "makepack/radio/n05c/ordermap.bin",
+      "destination": "BIN/DATA.PAC/181/#18"
+    },
+    {
+      "source": "makepack/radio/n05d/n05dRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/182/#5"
+    },
+    {
+      "source": "makepack/radio/n05d/n05dRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/182/#6"
+    },
+    {
+      "source": "makepack/radio/n05d/n05dRjpneng.pac",
+      "destination": "BIN/DATA.PAC/182/#7"
+    },
+    {
+      "source": "makepack/radio/n05d/n05dRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/182/#8"
+    },
+    {
+      "source": "makepack/radio/n05d/livemap.bin",
+      "destination": "BIN/DATA.PAC/182/#17"
+    },
+    {
+      "source": "makepack/radio/n05d/ordermap.bin",
+      "destination": "BIN/DATA.PAC/182/#18"
+    },
+    {
+      "source": "makepack/radio/n06a/n06aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/183/#5"
+    },
+    {
+      "source": "makepack/radio/n06a/n06aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/183/#6"
+    },
+    {
+      "source": "makepack/radio/n06a/n06aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/183/#7"
+    },
+    {
+      "source": "makepack/radio/n06a/n06aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/183/#8"
+    },
+    {
+      "source": "makepack/radio/n06a/livemap.bin",
+      "destination": "BIN/DATA.PAC/183/#17"
+    },
+    {
+      "source": "makepack/radio/n06a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/183/#18"
+    },
+    {
+      "source": "makepack/radio/n06b/n06bRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/184/#5"
+    },
+    {
+      "source": "makepack/radio/n06b/n06bRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/184/#6"
+    },
+    {
+      "source": "makepack/radio/n06b/n06bRjpneng.pac",
+      "destination": "BIN/DATA.PAC/184/#7"
+    },
+    {
+      "source": "makepack/radio/n06b/n06bRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/184/#8"
+    },
+    {
+      "source": "makepack/radio/n06b/livemap.bin",
+      "destination": "BIN/DATA.PAC/184/#17"
+    },
+    {
+      "source": "makepack/radio/n06b/ordermap.bin",
+      "destination": "BIN/DATA.PAC/184/#18"
+    },
+    {
+      "source": "makepack/radio/n06c/n06cRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/185/#5"
+    },
+    {
+      "source": "makepack/radio/n06c/n06cRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/185/#6"
+    },
+    {
+      "source": "makepack/radio/n06c/n06cRjpneng.pac",
+      "destination": "BIN/DATA.PAC/185/#7"
+    },
+    {
+      "source": "makepack/radio/n06c/n06cRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/185/#8"
+    },
+    {
+      "source": "makepack/radio/n06c/livemap.bin",
+      "destination": "BIN/DATA.PAC/185/#17"
+    },
+    {
+      "source": "makepack/radio/n06c/ordermap.bin",
+      "destination": "BIN/DATA.PAC/185/#18"
+    },
+    {
+      "source": "makepack/radio/n06d/n06dRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/186/#5"
+    },
+    {
+      "source": "makepack/radio/n06d/n06dRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/186/#6"
+    },
+    {
+      "source": "makepack/radio/n06d/n06dRjpneng.pac",
+      "destination": "BIN/DATA.PAC/186/#7"
+    },
+    {
+      "source": "makepack/radio/n06d/n06dRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/186/#8"
+    },
+    {
+      "source": "makepack/radio/n06d/livemap.bin",
+      "destination": "BIN/DATA.PAC/186/#17"
+    },
+    {
+      "source": "makepack/radio/n06d/ordermap.bin",
+      "destination": "BIN/DATA.PAC/186/#18"
+    },
+    {
+      "source": "makepack/radio/t01a/t01aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/187/#5"
+    },
+    {
+      "source": "makepack/radio/t01a/t01aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/187/#6"
+    },
+    {
+      "source": "makepack/radio/t01a/t01aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/187/#7"
+    },
+    {
+      "source": "makepack/radio/t01a/t01aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/187/#8"
+    },
+    {
+      "source": "makepack/radio/t01a/livemap.bin",
+      "destination": "BIN/DATA.PAC/187/#17"
+    },
+    {
+      "source": "makepack/radio/t01a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/187/#18"
+    },
+    {
+      "source": "makepack/radio/t02a/t02aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/188/#5"
+    },
+    {
+      "source": "makepack/radio/t02a/t02aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/188/#6"
+    },
+    {
+      "source": "makepack/radio/t02a/t02aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/188/#7"
+    },
+    {
+      "source": "makepack/radio/t02a/t02aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/188/#8"
+    },
+    {
+      "source": "makepack/radio/t02a/livemap.bin",
+      "destination": "BIN/DATA.PAC/188/#17"
+    },
+    {
+      "source": "makepack/radio/t02a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/188/#18"
+    },
+    {
+      "source": "makepack/radio/t03a/t03aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/189/#5"
+    },
+    {
+      "source": "makepack/radio/t03a/t03aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/189/#6"
+    },
+    {
+      "source": "makepack/radio/t03a/t03aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/189/#7"
+    },
+    {
+      "source": "makepack/radio/t03a/t03aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/189/#8"
+    },
+    {
+      "source": "makepack/radio/t03a/livemap.bin",
+      "destination": "BIN/DATA.PAC/189/#17"
+    },
+    {
+      "source": "makepack/radio/t03a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/189/#18"
+    },
+    {
+      "source": "makepack/radio/t04a/t04aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/190/#5"
+    },
+    {
+      "source": "makepack/radio/t04a/t04aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/190/#6"
+    },
+    {
+      "source": "makepack/radio/t04a/t04aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/190/#7"
+    },
+    {
+      "source": "makepack/radio/t04a/t04aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/190/#8"
+    },
+    {
+      "source": "makepack/radio/t04a/livemap.bin",
+      "destination": "BIN/DATA.PAC/190/#17"
+    },
+    {
+      "source": "makepack/radio/t04a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/190/#18"
+    },
+    {
+      "source": "makepack/radio/t05a/t05aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/191/#5"
+    },
+    {
+      "source": "makepack/radio/t05a/t05aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/191/#6"
+    },
+    {
+      "source": "makepack/radio/t05a/t05aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/191/#7"
+    },
+    {
+      "source": "makepack/radio/t05a/t05aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/191/#8"
+    },
+    {
+      "source": "makepack/radio/t05a/livemap.bin",
+      "destination": "BIN/DATA.PAC/191/#17"
+    },
+    {
+      "source": "makepack/radio/t05a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/191/#18"
+    },
+    {
+      "source": "makepack/radio/t06a/t06aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/192/#5"
+    },
+    {
+      "source": "makepack/radio/t06a/t06aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/192/#6"
+    },
+    {
+      "source": "makepack/radio/t06a/t06aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/192/#7"
+    },
+    {
+      "source": "makepack/radio/t06a/t06aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/192/#8"
+    },
+    {
+      "source": "makepack/radio/t06a/livemap.bin",
+      "destination": "BIN/DATA.PAC/192/#17"
+    },
+    {
+      "source": "makepack/radio/t06a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/192/#18"
+    },
+    {
+      "source": "makepack/radio/t07a/t07aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/193/#5"
+    },
+    {
+      "source": "makepack/radio/t07a/t07aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/193/#6"
+    },
+    {
+      "source": "makepack/radio/t07a/t07aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/193/#7"
+    },
+    {
+      "source": "makepack/radio/t07a/t07aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/193/#8"
+    },
+    {
+      "source": "makepack/radio/t07a/livemap.bin",
+      "destination": "BIN/DATA.PAC/193/#17"
+    },
+    {
+      "source": "makepack/radio/t07a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/193/#18"
+    },
+    {
+      "source": "makepack/radio/t08a/t08aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/194/#5"
+    },
+    {
+      "source": "makepack/radio/t08a/t08aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/194/#6"
+    },
+    {
+      "source": "makepack/radio/t08a/t08aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/194/#7"
+    },
+    {
+      "source": "makepack/radio/t08a/t08aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/194/#8"
+    },
+    {
+      "source": "makepack/radio/t08a/livemap.bin",
+      "destination": "BIN/DATA.PAC/194/#17"
+    },
+    {
+      "source": "makepack/radio/t08a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/194/#18"
+    },
+    {
+      "source": "makepack/radio/t09a/t09aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/195/#5"
+    },
+    {
+      "source": "makepack/radio/t09a/t09aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/195/#6"
+    },
+    {
+      "source": "makepack/radio/t09a/t09aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/195/#7"
+    },
+    {
+      "source": "makepack/radio/t09a/t09aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/195/#8"
+    },
+    {
+      "source": "makepack/radio/t09a/livemap.bin",
+      "destination": "BIN/DATA.PAC/195/#17"
+    },
+    {
+      "source": "makepack/radio/t09a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/195/#18"
+    },
+    {
+      "source": "makepack/radio/t10a/t10aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/196/#5"
+    },
+    {
+      "source": "makepack/radio/t10a/t10aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/196/#6"
+    },
+    {
+      "source": "makepack/radio/t10a/t10aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/196/#7"
+    },
+    {
+      "source": "makepack/radio/t10a/t10aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/196/#8"
+    },
+    {
+      "source": "makepack/radio/t10a/livemap.bin",
+      "destination": "BIN/DATA.PAC/196/#17"
+    },
+    {
+      "source": "makepack/radio/t10a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/196/#18"
+    },
+    {
+      "source": "makepack/radio/t11a/t11aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/197/#5"
+    },
+    {
+      "source": "makepack/radio/t11a/t11aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/197/#6"
+    },
+    {
+      "source": "makepack/radio/t11a/t11aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/197/#7"
+    },
+    {
+      "source": "makepack/radio/t11a/t11aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/197/#8"
+    },
+    {
+      "source": "makepack/radio/t11a/livemap.bin",
+      "destination": "BIN/DATA.PAC/197/#17"
+    },
+    {
+      "source": "makepack/radio/t11a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/197/#18"
+    },
+    {
+      "source": "makepack/radio/t12a/t12aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/198/#5"
+    },
+    {
+      "source": "makepack/radio/t12a/t12aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/198/#6"
+    },
+    {
+      "source": "makepack/radio/t12a/t12aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/198/#7"
+    },
+    {
+      "source": "makepack/radio/t12a/t12aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/198/#8"
+    },
+    {
+      "source": "makepack/radio/t12a/livemap.bin",
+      "destination": "BIN/DATA.PAC/198/#17"
+    },
+    {
+      "source": "makepack/radio/t12a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/198/#18"
+    },
+    {
+      "source": "makepack/radio/t13a/t13aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/199/#5"
+    },
+    {
+      "source": "makepack/radio/t13a/t13aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/199/#6"
+    },
+    {
+      "source": "makepack/radio/t13a/t13aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/199/#7"
+    },
+    {
+      "source": "makepack/radio/t13a/t13aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/199/#8"
+    },
+    {
+      "source": "makepack/radio/t13a/livemap.bin",
+      "destination": "BIN/DATA.PAC/199/#17"
+    },
+    {
+      "source": "makepack/radio/t13a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/199/#18"
+    },
+    {
+      "source": "makepack/radio/t14a/t14aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/200/#5"
+    },
+    {
+      "source": "makepack/radio/t14a/t14aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/200/#6"
+    },
+    {
+      "source": "makepack/radio/t14a/t14aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/200/#7"
+    },
+    {
+      "source": "makepack/radio/t14a/t14aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/200/#8"
+    },
+    {
+      "source": "makepack/radio/t14a/livemap.bin",
+      "destination": "BIN/DATA.PAC/200/#17"
+    },
+    {
+      "source": "makepack/radio/t14a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/200/#18"
+    },
+    {
+      "source": "makepack/radio/t15a/t15aRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/201/#5"
+    },
+    {
+      "source": "makepack/radio/t15a/t15aRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/201/#6"
+    },
+    {
+      "source": "makepack/radio/t15a/t15aRjpneng.pac",
+      "destination": "BIN/DATA.PAC/201/#7"
+    },
+    {
+      "source": "makepack/radio/t15a/t15aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/201/#8"
+    },
+    {
+      "source": "makepack/radio/t15a/livemap.bin",
+      "destination": "BIN/DATA.PAC/201/#17"
+    },
+    {
+      "source": "makepack/radio/t15a/ordermap.bin",
+      "destination": "BIN/DATA.PAC/201/#18"
+    },
+    {
+      "source": "makepack/radio/ss03/ss03Rjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/213/#5"
+    },
+    {
+      "source": "makepack/radio/ss03/ss03Rjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/213/#6"
+    },
+    {
+      "source": "makepack/radio/ss03/ss03Rjpneng.pac",
+      "destination": "BIN/DATA.PAC/213/#7"
+    },
+    {
+      "source": "makepack/radio/ss03/ss03Rjpneng.tbl",
+      "destination": "BIN/DATA.PAC/213/#8"
+    },
+    {
+      "source": "makepack/radio/ss03/livemap.bin",
+      "destination": "BIN/DATA.PAC/213/#17"
+    },
+    {
+      "source": "makepack/radio/ss03/ordermap.bin",
+      "destination": "BIN/DATA.PAC/213/#18"
+    },
+    {
+      "source": "makepack/radio/ss04/ss04Rjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/214/#5"
+    },
+    {
+      "source": "makepack/radio/ss04/ss04Rjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/214/#6"
+    },
+    {
+      "source": "makepack/radio/ss04/ss04Rjpneng.pac",
+      "destination": "BIN/DATA.PAC/214/#7"
+    },
+    {
+      "source": "makepack/radio/ss04/ss04Rjpneng.tbl",
+      "destination": "BIN/DATA.PAC/214/#8"
+    },
+    {
+      "source": "makepack/radio/ss04/livemap.bin",
+      "destination": "BIN/DATA.PAC/214/#17"
+    },
+    {
+      "source": "makepack/radio/ss04/ordermap.bin",
+      "destination": "BIN/DATA.PAC/214/#18"
+    },
+    {
+      "source": "makepack/radio/ot01/ot01Rjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/231/#5"
+    },
+    {
+      "source": "makepack/radio/ot01/ot01Rjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/231/#6"
+    },
+    {
+      "source": "makepack/radio/ot01/ot01Rjpneng.pac",
+      "destination": "BIN/DATA.PAC/231/#7"
+    },
+    {
+      "source": "makepack/radio/ot01/ot01Rjpneng.tbl",
+      "destination": "BIN/DATA.PAC/231/#8"
+    },
+    {
+      "source": "makepack/radio/ot01/livemap.bin",
+      "destination": "BIN/DATA.PAC/231/#17"
+    },
+    {
+      "source": "makepack/radio/ot01/ordermap.bin",
+      "destination": "BIN/DATA.PAC/231/#18"
+    }
+  ],
+  "excluded_empty_slots": [
+    {
+      "source": "makepack/radio/k13a/k13aRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/167/#8"
+    },
+    {
+      "source": "makepack/radio/yeee/yeeeRjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/202/#5"
+    },
+    {
+      "source": "makepack/radio/yeee/yeeeRjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/202/#6"
+    },
+    {
+      "source": "makepack/radio/yeee/yeeeRjpneng.pac",
+      "destination": "BIN/DATA.PAC/202/#7"
+    },
+    {
+      "source": "makepack/radio/yeee/yeeeRjpneng.tbl",
+      "destination": "BIN/DATA.PAC/202/#8"
+    },
+    {
+      "source": "makepack/radio/ss01/ss01Rjpnjpn.pac",
+      "destination": "BIN/DATA.PAC/211/#5"
+    },
+    {
+      "source": "makepack/radio/ss01/ss01Rjpnjpn.tbl",
+      "destination": "BIN/DATA.PAC/211/#6"
+    },
+    {
+      "source": "makepack/radio/ss01/ss01Rjpneng.pac",
+      "destination": "BIN/DATA.PAC/211/#7"
+    },
+    {
+      "source": "makepack/radio/ss01/ss01Rjpneng.tbl",
+      "destination": "BIN/DATA.PAC/211/#8"
+    }
+  ]
+}
